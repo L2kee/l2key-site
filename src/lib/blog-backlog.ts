@@ -12853,7 +12853,7 @@ export const BLOG_BACKLOG: BlogPost[] = [
     description:
       "What a physical therapy clinic website needs. Clear conditions treated, insurance and direct access answers, first visit details, and fast booking on mobile.",
     excerpt: "The pages and details that turn a doctor's referral or a Google search into a booked evaluation.",
-    date: "2026-11-24",
+    date: "2026-11-28",
     tag: "Web Design",
     relatedHref: "/web-design-agency-orlando",
     relatedLabel: "See our web design service",
@@ -12922,7 +12922,7 @@ export const BLOG_BACKLOG: BlogPost[] = [
     description:
       "How med spas use AI automation for inquiries, consultations, reminders, aftercare, and rebooking, plus where human judgment has to stay in charge.",
     excerpt: "The front desk work AI can handle at a med spa, and the clinical lines it should never cross.",
-    date: "2026-11-24",
+    date: "2026-11-28",
     tag: "AI Automation",
     relatedHref: "/ai",
     relatedLabel: "See the AI Front Desk",
@@ -12991,7 +12991,7 @@ export const BLOG_BACKLOG: BlogPost[] = [
     description:
       "How to write page titles and meta descriptions for a local business website. What they do, length guidelines, examples, and the mistakes that cost clicks.",
     excerpt: "The two lines of text that decide whether searchers pick you or the competitor above you.",
-    date: "2026-11-24",
+    date: "2026-11-28",
     tag: "SEO",
     relatedHref: "/seo-agency-orlando",
     relatedLabel: "See our SEO service",

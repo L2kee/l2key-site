@@ -732,6 +732,9 @@ const PUBLISHED_BACKLOG_SLUGS = [
   "who-should-own-your-website-and-domain",
   "seo-for-personal-injury-lawyers",
   "google-reviews-for-acupuncturists",
+  "website-design-for-physical-therapists",
+  "ai-automation-for-med-spas",
+  "page-titles-and-meta-descriptions-that-get-clicks",
 ];
 
 // Newest first, so each drip publish shows up at the top of /blog. The sort
