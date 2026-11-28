@@ -244,5 +244,23 @@
     "post": "2026-11-28-optimizely-hijack-your-scripts",
     "due": "2026-11-28T19:00:00-05:00",
     "fmt": "reel_vo_bf_lily@1.15_m2"
+  },
+  "2026-11-28 12:30|6aee7ad3e29c69a1718c1f7a": {
+    "buffer": "6b0ad3bd8e7dd71de78f4e06",
+    "post": "2026-11-28-zigzag-logo-to-embroidery",
+    "due": "2026-11-28T12:30:00-05:00",
+    "fmt": "image"
+  },
+  "2026-11-28 12:30|6ac29f8e6a5c39ccb6139c75": {
+    "buffer": "6b0ad3bd0f9559e0ce14aa56",
+    "post": "2026-11-28-zigzag-logo-to-embroidery",
+    "due": "2026-11-28T12:30:00-05:00",
+    "fmt": "image"
+  },
+  "2026-11-29 08:00|6aee7ad3e29c69a1718c1f7a": {
+    "buffer": "6b0ad3bf0f9559e0ce14ab16",
+    "post": "2026-11-29-web-design-promo-owned-site",
+    "due": "2026-11-29T08:00:00-05:00",
+    "fmt": "reel_vo_bf_lily@1.15_m2"
   }
 }
