@@ -13056,7 +13056,7 @@ export const BLOG_BACKLOG: BlogPost[] = [
     description:
       "A practical guide to writing service pages for a local business. What to include, the order that works, how to handle pricing, and how to end with a clear next step.",
     excerpt: "What to put on a service page so the visitor knows you can do it and calls you to do it.",
-    date: "2026-11-24",
+    date: "2026-11-29",
     tag: "Web Design",
     relatedHref: "/web-design-agency-orlando",
     relatedLabel: "See our web design service",
@@ -13130,7 +13130,7 @@ export const BLOG_BACKLOG: BlogPost[] = [
     description:
       "How healthcare, legal, and financial businesses can reply to online reviews without exposing client information. Safe reply examples and the mistakes to avoid.",
     excerpt: "How clinics, law firms, and advisors can answer reviews warmly without revealing anything they shouldn't.",
-    date: "2026-11-24",
+    date: "2026-11-29",
     tag: "Reviews",
     relatedHref: "/google-reviews-orlando",
     relatedLabel: "See our reviews service",
@@ -13195,7 +13195,7 @@ export const BLOG_BACKLOG: BlogPost[] = [
     description:
       "Which logo file formats your business needs, what each one is for, how to tell if your files are good enough, and what to ask your designer for.",
     excerpt: "SVG, PNG, PDF, and the rest, and which logo file to send when the printer or the web person asks.",
-    date: "2026-11-24",
+    date: "2026-11-29",
     tag: "Brand Design",
     relatedHref: "/brand-design",
     relatedLabel: "See our brand design service",

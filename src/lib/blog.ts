@@ -735,6 +735,9 @@ const PUBLISHED_BACKLOG_SLUGS = [
   "website-design-for-physical-therapists",
   "ai-automation-for-med-spas",
   "page-titles-and-meta-descriptions-that-get-clicks",
+  "how-to-write-a-services-page",
+  "replying-to-reviews-without-breaking-privacy-rules",
+  "logo-files-every-business-should-have",
 ];
 
 // Newest first, so each drip publish shows up at the top of /blog. The sort
