@@ -292,5 +292,17 @@
     "post": "2026-11-29-voss-accusation-audit",
     "due": "2026-11-29T12:30:00-05:00",
     "fmt": "reel_vo_bf_lily@1.15_m2"
+  },
+  "2026-11-29 19:00|6aee7ad3e29c69a1718c1f7a": {
+    "buffer": "6b0c298d3e3c740122b433fd",
+    "post": "2026-11-29-ai-ask-me-questions-tip",
+    "due": "2026-11-29T19:00:00-05:00",
+    "fmt": "image"
+  },
+  "2026-11-29 19:00|6ac29f8e6a5c39ccb6139c75": {
+    "buffer": "6b0c298d3e3c740122b43442",
+    "post": "2026-11-29-ai-ask-me-questions-tip",
+    "due": "2026-11-29T19:00:00-05:00",
+    "fmt": "image"
   }
 }
