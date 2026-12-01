@@ -64,5 +64,35 @@
     "post": "2026-12-01-stalwart-own-mail-server",
     "due": "2026-12-01T12:30:00-05:00",
     "fmt": "reel_vo_bf_lily@1.15_m2"
+  },
+  "2026-12-01 08:00|6aee7ad3e29c69a1718c1f7a": {
+    "buffer": "6b0e70decf30ce2bf04c69ee",
+    "post": "2026-12-01-ai-root-cause-bug",
+    "due": "2026-12-01T08:00:00-05:00",
+    "fmt": "image"
+  },
+  "2026-12-01 08:00|6ac29f8e6a5c39ccb6139c75": {
+    "buffer": "6b0e70dfea667602cb973de4",
+    "post": "2026-12-01-ai-root-cause-bug",
+    "due": "2026-12-01T08:00:00-05:00",
+    "fmt": "image"
+  },
+  "2026-12-02 08:00|6aee7ad3e29c69a1718c1f7a": {
+    "buffer": "6b0e70dfea667602cb973e82",
+    "post": "2026-12-02-ai-recording-clips",
+    "due": "2026-12-02T08:00:00-05:00",
+    "fmt": "reel_vo_bf_lily@1.15_m2"
+  },
+  "2026-12-02 08:00|6ad443b8778b240e2f4389b4": {
+    "buffer": "6b0e70e048bc0a8b6eeb9bff",
+    "post": "2026-12-02-ai-recording-clips",
+    "due": "2026-12-02T08:00:00-05:00",
+    "fmt": "reel_vo_bf_lily@1.15_m2"
+  },
+  "2026-12-02 08:00|6ac29f8e6a5c39ccb6139c75": {
+    "buffer": "6b0e70e0cf30ce2bf04c6aa9",
+    "post": "2026-12-02-ai-recording-clips",
+    "due": "2026-12-02T08:00:00-05:00",
+    "fmt": "reel_vo_bf_lily@1.15_m2"
   }
 }
