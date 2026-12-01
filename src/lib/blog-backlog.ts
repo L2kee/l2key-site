@@ -13264,7 +13264,7 @@ export const BLOG_BACKLOG: BlogPost[] = [
     description:
       "How a small business can track where its leads come from. Simple methods, what to record in your CRM, and how to use the numbers to spend smarter.",
     excerpt: "A simple way to find out which marketing actually brings in customers, without a marketing department.",
-    date: "2026-11-24",
+    date: "2026-12-01",
     tag: "CRM",
     relatedHref: "/custom-crm-development-orlando",
     relatedLabel: "See our custom CRM service",
@@ -13324,7 +13324,7 @@ export const BLOG_BACKLOG: BlogPost[] = [
     description:
       "How AI assistants like ChatGPT, Gemini, and Copilot use online reviews when recommending local businesses, and what you can do to be described well.",
     excerpt: "Why the words in your reviews may shape how AI assistants describe and recommend your business.",
-    date: "2026-11-24",
+    date: "2026-12-01",
     tag: "AI Search",
     relatedHref: "/generative-engine-optimization-orlando",
     relatedLabel: "See our AI search service",
@@ -13388,7 +13388,7 @@ export const BLOG_BACKLOG: BlogPost[] = [
     description:
       "How physical therapy clinics can win local search. Condition and surgery pages, Google Business Profile basics, direct access content, and referral friendly pages.",
     excerpt: "How a PT clinic gets found by patients searching on their own, not just through doctor referrals.",
-    date: "2026-11-24",
+    date: "2026-12-01",
     tag: "SEO",
     relatedHref: "/seo-agency-orlando",
     relatedLabel: "See our SEO service",
