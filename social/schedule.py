@@ -70,6 +70,13 @@ FIRST_OF_DAY_ONLY = ("facebook",)
 REEL_SERVICES = ("instagram", "tiktok", "youtube")
 # Channels that only take video, so a post waits for its reel instead of falling back to the carousel.
 VIDEO_ONLY = ("youtube",)
+# Most posts a channel may send in any rolling 24 hours. Buffer's free plan lets a YouTube channel send 2 per 24 hours
+# (paid plans with a verified email get 100, Buffer's YouTube error library, checked 2026-12-02). It counts a rolling
+# window, not a calendar day: 11-28 8 AM and 7 PM went out, then 11-29 8 AM failed with "The daily posting limit for
+# this channel has been reached". Instagram's 25 per 24 hours is far above our 3 a day, so it needs no cap here.
+ROLLING_CAPS = {"youtube": 2}
+# Buffer sends a few minutes after the due time, so the window carries a margin.
+ROLLING_WINDOW = timedelta(hours=24, minutes=30)
 FALLBACK_HOURS = 12
 # The tagline changes to "AI skills and people skills" from this date (Moe, 2026-10-24). Keep in step with style.js and voice.py.
 PEOPLE_FROM = "2026-11-02"
@@ -124,7 +131,7 @@ def failed_posts(org_id):
     """Posts Buffer tried to send and couldn't, such as when a channel lost its login."""
     q = """query($id: OrganizationId!, $after: String) {
       posts(first: 100, after: $after, input: {organizationId: $id, filter: {status: [error]}}) {
-        edges { node { id channelId dueAt text } } pageInfo { hasNextPage endCursor } } }"""
+        edges { node { id channelId dueAt text error { message } } } pageInfo { hasNextPage endCursor } } }"""
     found, after = [], None
     while True:
         page = gql(q, {"id": org_id, "after": after})["posts"]
@@ -145,7 +152,8 @@ def report_failed(orgs, chans):
     for org in orgs:
         for n in failed_posts(org["id"]):
             first = (n["text"] or "").strip().splitlines()[0][:80] if (n["text"] or "").strip() else ""
-            print(f"FAILED IN BUFFER: {names.get(n['channelId'], n['channelId'])} | due {n['dueAt']} | {first}")
+            why = ((n.get("error") or {}).get("message") or "no reason given").strip()
+            print(f"FAILED IN BUFFER: {names.get(n['channelId'], n['channelId'])} | due {n['dueAt']} | {first} | {why}")
             total += 1
     if total:
         print(f"{total} post(s) failed in Buffer. Open Buffer, refresh the channel if it asks, then retry or delete them.")
@@ -312,6 +320,8 @@ def sync():
             or (s[2]["service"] not in VIDEO_ONLY
                 and (s[0] <= now + timedelta(hours=FALLBACK_HOURS) or s[4] in weeks[s[3]][1]))]
 
+        slots = within_rolling_caps(slots, weeks, now)
+
         # Stale entries: old key format, or a slot whose post was rewritten, moved, or now has a reel.
         # Delete if still booked.
         wanted = {key: (pid(p), due.isoformat(), fmt(p, c)) for due, p, c, path, key in slots}
@@ -387,6 +397,37 @@ def sync():
         print(f"{org['name']}: {len(booked)} of {cap} scheduled posts in use")
     failed += report_failed(orgs, targets)
     return 1 if failed else 0
+
+
+def within_rolling_caps(slots, weeks, now):
+    """Drop the slots that would push a channel in ROLLING_CAPS past its limit in any rolling 24 hours.
+
+    Posts already due (sent, or failed, which counts the safe way) come from the state files. Upcoming slots are taken
+    soonest first, so the post that loses its place on the capped channel is the later one, and it still goes out on
+    every other channel. A dropped slot that was already booked gets unbooked by the stale entry step after this.
+    """
+    channel_ids = {c["id"] for _, _, c, _, _ in slots if c["service"] in ROLLING_CAPS}
+    if not channel_ids:
+        return slots
+    taken = {cid: [] for cid in channel_ids}
+    for _, state, _ in weeks.values():
+        for key, entry in state.items():
+            cid = key.rsplit("|", 1)[-1]
+            if cid in taken and isinstance(entry, dict) and entry.get("due"):
+                due = datetime.fromisoformat(entry["due"])
+                if due <= now + timedelta(minutes=10):
+                    taken[cid].append(due)
+    keep = []
+    for slot in sorted(slots, key=lambda s: s[0]):
+        due, p, c, path, key = slot
+        if c["id"] in taken:
+            recent = [t for t in taken[c["id"]] if due - ROLLING_WINDOW < t <= due]
+            if len(recent) >= ROLLING_CAPS[c["service"]]:
+                print(f"{key} {c['service']}: skipped, {len(recent)} posts already in the 24 hours before {due:%m-%d %H:%M}")
+                continue
+            taken[c["id"]].append(due)
+        keep.append(slot)
+    return keep
 
 
 def cleanup():
