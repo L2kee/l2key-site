@@ -13459,7 +13459,7 @@ export const BLOG_BACKLOG: BlogPost[] = [
     description:
       "Where AI automation helps accounting and bookkeeping firms. Document collection, reminders, intake, calls, and the work that must stay with professionals.",
     excerpt: "The client chasing and admin work AI can take off a busy accounting firm, and the judgment it can't replace.",
-    date: "2026-11-24",
+    date: "2026-12-02",
     tag: "AI Automation",
     relatedHref: "/ai-automation-orlando",
     relatedLabel: "See our AI automation service",
@@ -13522,7 +13522,7 @@ export const BLOG_BACKLOG: BlogPost[] = [
     description:
       "How physical therapy clinics can earn more Google reviews at the right moments in a plan of care, what new patients read in them, and how to reply safely.",
     excerpt: "The best moments in a plan of care to ask for a review, and how to reply without sharing patient details.",
-    date: "2026-11-24",
+    date: "2026-12-02",
     tag: "Reviews",
     relatedHref: "/google-reviews-orlando",
     relatedLabel: "See our reviews service",
@@ -13588,7 +13588,7 @@ export const BLOG_BACKLOG: BlogPost[] = [
     description:
       "What an accounting or CPA firm website needs. Clear services, who you serve, credentials, secure client portal access, pricing approach, and a simple way to book.",
     excerpt: "What clients look for on an accountant's website before they trust you with their finances.",
-    date: "2026-11-24",
+    date: "2026-12-02",
     tag: "Web Design",
     relatedHref: "/web-design-agency-orlando",
     relatedLabel: "See our web design service",
