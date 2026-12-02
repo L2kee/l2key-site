@@ -94,5 +94,53 @@
     "post": "2026-12-02-ai-recording-clips",
     "due": "2026-12-02T08:00:00-05:00",
     "fmt": "reel_vo_bf_lily@1.15_m2"
+  },
+  "2026-12-02 12:30|6aee7ad3e29c69a1718c1f7a": {
+    "buffer": "6b10240803f7dad14f0ed5e6",
+    "post": "2026-12-02-cialdini-give-first",
+    "due": "2026-12-02T12:30:00-05:00",
+    "fmt": "image"
+  },
+  "2026-12-02 12:30|6ac29f8e6a5c39ccb6139c75": {
+    "buffer": "6b102408f4880db4f6221290",
+    "post": "2026-12-02-cialdini-give-first",
+    "due": "2026-12-02T12:30:00-05:00",
+    "fmt": "image"
+  },
+  "2026-12-02 19:00|6aee7ad3e29c69a1718c1f7a": {
+    "buffer": "6b10240867b1ec9202800355",
+    "post": "2026-12-02-labs-hold-back-models",
+    "due": "2026-12-02T19:00:00-05:00",
+    "fmt": "reel_vo_bf_lily@1.15_m2"
+  },
+  "2026-12-02 19:00|6ad443b8778b240e2f4389b4": {
+    "buffer": "6b10240967b1ec92028004c0",
+    "post": "2026-12-02-labs-hold-back-models",
+    "due": "2026-12-02T19:00:00-05:00",
+    "fmt": "reel_vo_bf_lily@1.15_m2"
+  },
+  "2026-12-02 19:00|6ac29f8e6a5c39ccb6139c75": {
+    "buffer": "6b1024091053f76b5e58b9a2",
+    "post": "2026-12-02-labs-hold-back-models",
+    "due": "2026-12-02T19:00:00-05:00",
+    "fmt": "reel_vo_bf_lily@1.15_m2"
+  },
+  "2026-12-03 12:30|6aee7ad3e29c69a1718c1f7a": {
+    "buffer": "6b10240a0601ddd966fc421b",
+    "post": "2026-12-03-prusa-mcp-3d-print",
+    "due": "2026-12-03T12:30:00-05:00",
+    "fmt": "reel_vo_bf_lily@1.15_m2"
+  },
+  "2026-12-03 12:30|6ad443b8778b240e2f4389b4": {
+    "buffer": "6b10240a67b1ec92028004f9",
+    "post": "2026-12-03-prusa-mcp-3d-print",
+    "due": "2026-12-03T12:30:00-05:00",
+    "fmt": "reel_vo_bf_lily@1.15_m2"
+  },
+  "2026-12-03 12:30|6ac29f8e6a5c39ccb6139c75": {
+    "buffer": "6b10240b03f7dad14f0ed66b",
+    "post": "2026-12-03-prusa-mcp-3d-print",
+    "due": "2026-12-03T12:30:00-05:00",
+    "fmt": "reel_vo_bf_lily@1.15_m2"
   }
 }
