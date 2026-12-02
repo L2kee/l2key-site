@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, type House } from "lucide-react";
+import { type House } from "lucide-react";
 import { SERVICE_LINKS } from "@/lib/site-nav";
 
 // The services list lives in lib/site-nav.ts (shared with the funnel drawer).
@@ -21,8 +21,9 @@ function ServiceIcon({ icon: Icon }: { icon: typeof House }) {
 
 /** The homepage's left services menu (lg and up only, Moe 2026-11-08).
     Borderless by Moe's pick: a faint frosted wash, no edge (.rail-soft).
-    It stretches to the height of the hero beside it, with Get Started
-    pinned to the bottom. */
+    It stretches to the height of the hero beside it. No Get Started button
+    here (Moe 2026-12-02), so the first screen shows only two olive buttons,
+    the navbar's Get Started and the hero's free mockup button. */
 export function ServicesRail({ className = "" }: { className?: string }) {
   const top = RAIL_SERVICES.filter((s) => s.top);
   const rest = RAIL_SERVICES.filter((s) => !s.top);
@@ -61,12 +62,6 @@ export function ServicesRail({ className = "" }: { className?: string }) {
           </Link>
         ))}
       </nav>
-
-      <div className="mt-auto pt-4">
-        <Link href="/start" className="btn-solid w-full justify-center !py-2.5 text-sm">
-          Get Started <ArrowRight size={15} aria-hidden="true" />
-        </Link>
-      </div>
     </aside>
   );
 }

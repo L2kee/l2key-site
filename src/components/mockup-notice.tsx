@@ -9,7 +9,9 @@ import { isFunnelPath } from "@/lib/funnel-paths";
 import { submitMockupRequest, type MockupFormState } from "@/app/contact/actions";
 
 // Free homepage mockup offer. A small notice springs up from the bottom after
-// 8 seconds or a third of the page scrolled, once per visit. Closing it hides
+// 8 seconds or a third of the page scrolled, once per visit. On a page with
+// its own main button (the homepage hero) it waits until that button is
+// scrolled past instead, and tucks away while it is back in view. Closing it hides
 // it for 7 days, sending the form hides it for 90. The button opens the
 // request form in a <dialog> (a bottom sheet on phones, .mockup-* in
 // globals.css). Never on the contact page or the funnel pages, where it would
@@ -27,6 +29,15 @@ const OPEN_EVENT = "evo-open-mockup";
 export const openMockup = () => dispatchEvent(new Event(OPEN_EVENT));
 const HIDE_KEY = "evo-mockup-hide-until";
 const DAY = 86_400_000;
+// The page's own main button, such as the homepage hero's free mockup button
+// (hero-mockup-button.tsx). The phone action bar keys off it too.
+const PRIMARY_CTA = "[data-primary-cta]";
+
+/** True once the page's main button has scrolled up out of view. */
+function heroButtonPassed() {
+  const button = document.querySelector(PRIMARY_CTA);
+  return button !== null && button.getBoundingClientRect().bottom < 0;
+}
 
 const METHODS = [
   ["call", "Call"],
@@ -188,6 +199,14 @@ export function MockupNotice() {
   const [mounted, setMounted] = useState(false);
   const dialogRef = useRef<HTMLDialogElement>(null);
   const openWhenMounted = useRef(false);
+  // shownRef lets the scroll listener read the latest shown value, and
+  // tucked marks a notice hidden only because the hero button came back.
+  const shownRef = useRef(false);
+  const tucked = useRef(false);
+
+  useEffect(() => {
+    shownRef.current = shown;
+  }, [shown]);
 
   // openMockup(): mount if needed, then open the form.
   useEffect(() => {
@@ -230,18 +249,56 @@ export function MockupNotice() {
       requestAnimationFrame(() => requestAnimationFrame(() => setShown(true)));
       cleanup();
     };
+    // A page with its own main button (the homepage hero, data-primary-cta)
+    // waits until that button is scrolled past instead of using the timer, so
+    // the hero never shows a second free mockup button (Moe 2026-12-02).
+    const hasHeroButton = document.querySelector(PRIMARY_CTA) !== null;
     const onScroll = () => {
+      if (hasHeroButton) {
+        if (heroButtonPassed()) {
+          show();
+        }
+        return;
+      }
       const max = document.documentElement.scrollHeight - innerHeight;
-      if (max > 0 && scrollY / max > 0.33) show();
+      if (max > 0 && scrollY / max > 0.33) {
+        show();
+      }
     };
-    const timer = setTimeout(show, 8000);
+    const timer = hasHeroButton ? undefined : setTimeout(show, 8000);
     addEventListener("scroll", onScroll, { passive: true });
+    // A reload part way down the page has already passed the hero.
+    onScroll();
     function cleanup() {
       clearTimeout(timer);
       removeEventListener("scroll", onScroll);
     }
     return cleanup;
   }, [blocked, mounted]);
+
+  // Once it has sprung, scrolling back up to a page's own main button tucks
+  // the notice away, and scrolling past it again brings it back. A notice
+  // the visitor closed or used stays gone (tucked.current is false then).
+  useEffect(() => {
+    if (!mounted) {
+      return;
+    }
+    const onScroll = () => {
+      if (!document.querySelector(PRIMARY_CTA)) {
+        return;
+      }
+      const passed = heroButtonPassed();
+      if (!passed && shownRef.current) {
+        tucked.current = true;
+        setShown(false);
+      } else if (passed && tucked.current) {
+        tucked.current = false;
+        setShown(true);
+      }
+    };
+    addEventListener("scroll", onScroll, { passive: true });
+    return () => removeEventListener("scroll", onScroll);
+  }, [mounted]);
 
   // Leaving for the contact page or a funnel tucks it away.
   useEffect(() => {
@@ -254,9 +311,11 @@ export function MockupNotice() {
 
   const dismiss = () => {
     hideFor(7);
+    tucked.current = false;
     setShown(false);
   };
   const open = () => {
+    tucked.current = false;
     setShown(false);
     dialogRef.current?.showModal();
   };
