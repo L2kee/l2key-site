@@ -142,5 +142,17 @@
     "post": "2026-12-03-prusa-mcp-3d-print",
     "due": "2026-12-03T12:30:00-05:00",
     "fmt": "reel_vo_bf_lily@1.15_m2"
+  },
+  "2026-12-04 08:00|6aee7ad3e29c69a1718c1f7a": {
+    "buffer": "6b107fdbb6b3a83225b16513",
+    "post": "2026-12-04-ai-phishing-check",
+    "due": "2026-12-04T08:00:00-05:00",
+    "fmt": "reel_vo_bf_lily@1.15_m2"
+  },
+  "2026-12-04 08:00|6ad443b8778b240e2f4389b4": {
+    "buffer": "6b107fdb163497a811da046f",
+    "post": "2026-12-04-ai-phishing-check",
+    "due": "2026-12-04T08:00:00-05:00",
+    "fmt": "reel_vo_bf_lily@1.15_m2"
   }
 }
