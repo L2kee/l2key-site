@@ -209,8 +209,7 @@ export function Navbar() {
             onClick={() => setOpen(false)}
           >
             <Image src="/evogency-logo.png" alt="EVOGENCY logo" width={36} height={36} className="h-9 w-9 object-contain" />
-            {/* Dropped under 360px so the Get Started pill still fits. */}
-            <span className="text-sm font-semibold tracking-wide text-white max-[359px]:hidden">EVOGENCY</span>
+            <span className="text-sm font-semibold tracking-wide text-white">EVOGENCY</span>
           </Link>
 
           <DesktopLinks />
@@ -226,13 +225,10 @@ export function Navbar() {
             </Link>
           </div>
 
-          {/* Phones and tablets (Moe 2026-11-13): the Get Started pill sits
-              beside the burger so there is a tap target from the first frame. */}
-          <div className="flex items-center gap-2 lg:hidden">
-          <ThemeToggle />
-          <Link href="/start" className="btn-solid !px-3.5 !py-2 text-xs">
-            Get Started
-          </Link>
+          {/* Phones and tablets carry only the burger (Moe 2026-12-02, too
+              many buttons on one screen). Get Started and the theme switch
+              live in the menu, and the hero leads with the one main action. */}
+          <div className="flex items-center lg:hidden">
           <button
             ref={burgerRef}
             type="button"
@@ -263,22 +259,27 @@ export function Navbar() {
         aria-modal="true"
         aria-label="Site menu"
         inert={!open}
-        className={`menu-overlay fixed inset-0 z-[60] flex flex-col bg-black lg:hidden ${open ? "is-open" : ""} ${instant ? "menu-instant" : ""}`}
+        className={`menu-overlay fixed inset-0 z-[60] flex flex-col overflow-y-auto overscroll-contain bg-black lg:hidden ${open ? "is-open" : ""} ${instant ? "menu-instant" : ""}`}
       >
         <div className="flex items-center justify-between px-[25px] pt-[27px]">
           <span className="flex items-center gap-2.5">
             <Image src="/evogency-logo.png" alt="EVOGENCY logo" width={36} height={36} className="h-9 w-9 object-contain" />
             <span className="text-sm font-semibold tracking-wide text-white">EVOGENCY</span>
           </span>
-          <button
-            ref={closeRef}
-            type="button"
-            onClick={() => setOpen(false)}
-            aria-label="Close menu"
-            className="burger h-10 w-10 rounded-full border border-white/15 bg-white/5 text-white"
-          >
-            <i /><i /><i />
-          </button>
+          {/* The theme switch sits left of the X, so the X stays exactly on
+              the navbar's menu button (Moe 2026-12-02). */}
+          <div className="flex items-center gap-2">
+            <ThemeToggle />
+            <button
+              ref={closeRef}
+              type="button"
+              onClick={() => setOpen(false)}
+              aria-label="Close menu"
+              className="burger h-10 w-10 rounded-full border border-white/15 bg-white/5 text-white"
+            >
+              <i /><i /><i />
+            </button>
+          </div>
         </div>
 
         <nav className="flex flex-1 flex-col justify-center gap-2 px-8">

@@ -49,8 +49,17 @@ export function ActionBar() {
       return;
     }
     root.classList.add("has-action-bar");
+    // Where the page has its own main button (the homepage hero,
+    // data-primary-cta), the bar shows only while that button is off screen,
+    // above or below. So the same action never shows twice, and a short
+    // phone whose hero pushes the button below the fold still gets one in
+    // the first screen (Moe 2026-12-02). Other pages keep the 60% rule.
     const update = () => {
-      const show = window.scrollY > window.innerHeight * 0.6;
+      const cta = document.querySelector("[data-primary-cta]");
+      const box = cta?.getBoundingClientRect();
+      const show = box
+        ? box.bottom < 0 || box.top > window.innerHeight
+        : window.scrollY > window.innerHeight * 0.6;
       setOn(show);
       root.classList.toggle("action-bar-on", show);
     };

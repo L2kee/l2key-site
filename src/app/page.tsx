@@ -119,7 +119,9 @@ export default function Home() {
           </Link>
         </div>
 
-        <p className="hero-in mt-8 text-sm text-white/60 [--i:3] sm:[--i:4]">
+        {/* Hidden below lg, where Ava's bubble already offers the chat
+            (Moe 2026-12-02, too many buttons on one screen). */}
+        <p className="hero-in mt-8 hidden text-sm text-white/60 [--i:3] sm:[--i:4] lg:block">
           Got a question right now?{" "}
           <AskAvaLink className="font-semibold text-olive underline-offset-4 transition hover:text-white hover:underline" />{" "}
           She&apos;s the same tech we build for you.

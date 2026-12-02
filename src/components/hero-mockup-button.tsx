@@ -11,6 +11,7 @@ export function HeroMockupButton({ className = "" }: { className?: string }) {
   return (
     <a
       href="/contact"
+      data-primary-cta
       className={className}
       onClick={(e) => {
         e.preventDefault();
