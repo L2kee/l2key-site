@@ -13662,7 +13662,7 @@ export const BLOG_BACKLOG: BlogPost[] = [
     description:
       "What Core Web Vitals measure, how they affect your website and search, how to check your scores, and the most common fixes for slow or jumpy pages.",
     excerpt: "Google's three page experience measurements in plain language, and what to do if yours are poor.",
-    date: "2026-11-24",
+    date: "2026-12-03",
     tag: "Web Design",
     relatedHref: "/web-design-agency-orlando",
     relatedLabel: "See our web design service",
@@ -13722,7 +13722,7 @@ export const BLOG_BACKLOG: BlogPost[] = [
     description:
       "A plain guide to Google Search Console for small business owners. The reports that matter, what the numbers mean, and the few checks worth doing every month.",
     excerpt: "The handful of Search Console reports that matter for a small business, and what to look for in each.",
-    date: "2026-11-24",
+    date: "2026-12-03",
     tag: "SEO",
     relatedHref: "/seo-agency-orlando",
     relatedLabel: "See our SEO service",
@@ -13793,7 +13793,7 @@ export const BLOG_BACKLOG: BlogPost[] = [
     description:
       "How a small business can use AI to draft and send customer email replies without mistakes. Drafts versus auto send, guardrails, privacy, and review habits.",
     excerpt: "How to let AI speed up your inbox without letting it make promises your business can't keep.",
-    date: "2026-11-24",
+    date: "2026-12-03",
     tag: "AI Automation",
     relatedHref: "/ai-automation-orlando",
     relatedLabel: "See our AI automation service",
