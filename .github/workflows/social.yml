@@ -3,14 +3,17 @@ name: Social posts
 # Turns week files (social/<week>.json) into carousel slides and reels with motion served from
 # evogencyglobal.com/social/, and keeps the soonest posts booked in Buffer (Instagram and TikTok get the reel,
 # Facebook the carousel). No AI involved.
-# Buffer's free plan only holds 10 scheduled posts, so a twice daily sync refills it as posts go out.
-# GitHub can start scheduled runs hours late; that's fine here, the posts are booked well ahead.
+# Buffer's free plan only holds 10 scheduled posts, so an hourly sync refills it as posts go out.
+# GitHub starts scheduled runs late or drops them (12-02 04:17 UTC never ran), so it runs every hour (since 2026-12-03,
+# it was twice a day). A dropped run then costs an hour, not 12. The repo is public, so the runs cost nothing.
+# Every step is safe to repeat. Booking skips what's already booked, Monday cleanup finds nothing the second time,
+# and Sunday metrics skips a day that already has its file.
 on:
   push:
     branches: [master]
     paths: ["social/*.json"]
   schedule:
-    - cron: "17 4,16 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
     inputs:
       mode:
