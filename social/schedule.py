@@ -402,9 +402,11 @@ def sync():
 def within_rolling_caps(slots, weeks, now):
     """Drop the slots that would push a channel in ROLLING_CAPS past its limit in any rolling 24 hours.
 
-    Posts already due (sent, or failed, which counts the safe way) come from the state files. Upcoming slots are taken
-    soonest first, so the post that loses its place on the capped channel is the later one, and it still goes out on
-    every other channel. A dropped slot that was already booked gets unbooked by the stale entry step after this.
+    Posts already due (sent, or failed, which counts the safe way) come from the state files. Reruns (posts with
+    "rerun_of", from social/reruns.json) claim their place first, since they exist because a post failed once already
+    (Moe, 2026-12-03). The other upcoming slots are then taken soonest first, so the post that loses its place on the
+    capped channel is the later one (or the one a rerun bumps), and it still goes out on every other channel. A dropped
+    slot that was already booked gets unbooked by the stale entry step after this.
     """
     channel_ids = {c["id"] for _, _, c, _, _ in slots if c["service"] in ROLLING_CAPS}
     if not channel_ids:
@@ -417,17 +419,25 @@ def within_rolling_caps(slots, weeks, now):
                 due = datetime.fromisoformat(entry["due"])
                 if due <= now + timedelta(minutes=10):
                     taken[cid].append(due)
-    keep = []
-    for slot in sorted(slots, key=lambda s: s[0]):
-        due, p, c, path, key = slot
+
+    def fits(times, new, cap):
+        """Every rolling window that holds the new post (one ending on it or on a later post) stays within the cap."""
+        allt = times + [new]
+        return all(sum(1 for t in allt if x - ROLLING_WINDOW < t <= x) <= cap
+                   for x in allt if new <= x < new + ROLLING_WINDOW)
+
+    keep = set()
+    order = sorted(range(len(slots)), key=lambda i: (not slots[i][1].get("rerun_of"), slots[i][0]))
+    for i in order:
+        due, p, c, path, key = slots[i]
         if c["id"] in taken:
-            recent = [t for t in taken[c["id"]] if due - ROLLING_WINDOW < t <= due]
-            if len(recent) >= ROLLING_CAPS[c["service"]]:
-                print(f"{key} {c['service']}: skipped, {len(recent)} posts already in the 24 hours before {due:%m-%d %H:%M}")
+            if not fits(taken[c["id"]], due, ROLLING_CAPS[c["service"]]):
+                near = [t for t in taken[c["id"]] if abs(t - due) < ROLLING_WINDOW]
+                print(f"{key} {c['service']}: skipped, {len(near)} posts already within 24 hours of {due:%m-%d %H:%M}")
                 continue
             taken[c["id"]].append(due)
-        keep.append(slot)
-    return keep
+        keep.add(i)
+    return [s for i, s in enumerate(slots) if i in keep]
 
 
 def cleanup():
