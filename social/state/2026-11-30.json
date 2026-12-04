@@ -166,5 +166,47 @@
     "post": "2026-12-04-ai-phishing-check",
     "due": "2026-12-04T08:00:00-05:00",
     "fmt": "reel_vo_bf_lily@1.15_m2"
+  },
+  "2026-12-04 12:30|6aee7ad3e29c69a1718c1f7a": {
+    "buffer": "6b128b15ce89b8f0ddc71d04",
+    "post": "2026-12-04-covey-emotional-bank-account",
+    "due": "2026-12-04T12:30:00-05:00",
+    "fmt": "image"
+  },
+  "2026-12-04 12:30|6ac29f8e6a5c39ccb6139c75": {
+    "buffer": "6b128b1566112b086f9a7739",
+    "post": "2026-12-04-covey-emotional-bank-account",
+    "due": "2026-12-04T12:30:00-05:00",
+    "fmt": "image"
+  },
+  "2026-12-04 19:00|6aee7ad3e29c69a1718c1f7a": {
+    "buffer": "6b128b1694f2610a0ae9b632",
+    "post": "2026-12-04-inkling-2-mini-open-model",
+    "due": "2026-12-04T19:00:00-05:00",
+    "fmt": "reel_vo_bf_lily@1.15_m2"
+  },
+  "2026-12-04 19:00|6ad443b8778b240e2f4389b4": {
+    "buffer": "6b128b1666112b086f9a7794",
+    "post": "2026-12-04-inkling-2-mini-open-model",
+    "due": "2026-12-04T19:00:00-05:00",
+    "fmt": "reel_vo_bf_lily@1.15_m2"
+  },
+  "2026-12-04 19:00|6ac29f8e6a5c39ccb6139c75": {
+    "buffer": "6b128b175429ccb1496d00c2",
+    "post": "2026-12-04-inkling-2-mini-open-model",
+    "due": "2026-12-04T19:00:00-05:00",
+    "fmt": "reel_vo_bf_lily@1.15_m2"
+  },
+  "2026-12-05 12:30|6aee7ad3e29c69a1718c1f7a": {
+    "buffer": "6b128b1866112b086f9a781f",
+    "post": "2026-12-05-deepl-voice-live-subtitles",
+    "due": "2026-12-05T12:30:00-05:00",
+    "fmt": "reel_vo_bf_lily@1.15_m2"
+  },
+  "2026-12-05 12:30|6ad443b8778b240e2f4389b4": {
+    "buffer": "6b128b185429ccb1496d0137",
+    "post": "2026-12-05-deepl-voice-live-subtitles",
+    "due": "2026-12-05T12:30:00-05:00",
+    "fmt": "reel_vo_bf_lily@1.15_m2"
   }
 }
