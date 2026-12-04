@@ -13859,7 +13859,7 @@ export const BLOG_BACKLOG: BlogPost[] = [
     description:
       "How to choose fonts for your business brand. Serif versus sans serif, pairing two fonts, readability, licensing, and staying consistent everywhere.",
     excerpt: "How to pick brand fonts that look right, read easily, and stay consistent everywhere you use them.",
-    date: "2026-11-24",
+    date: "2026-12-04",
     tag: "Brand Design",
     relatedHref: "/brand-design",
     relatedLabel: "See our brand design service",
@@ -13923,7 +13923,7 @@ export const BLOG_BACKLOG: BlogPost[] = [
     description:
       "What a progressive web app is, how it differs from a native app, when it makes sense for a small business, and its real limits on iPhone and Android.",
     excerpt: "A website that installs like an app, and when that's a smarter choice than building a real app.",
-    date: "2026-11-24",
+    date: "2026-12-04",
     tag: "Mobile Apps",
     relatedHref: "/mobile-app-development-orlando",
     relatedLabel: "See our app development service",
@@ -13983,7 +13983,7 @@ export const BLOG_BACKLOG: BlogPost[] = [
     description:
       "How local service businesses can use Nextdoor well. Claiming a business page, earning recommendations, helping in threads, and avoiding what backfires.",
     excerpt: "How to show up on Nextdoor in a way neighbors appreciate instead of mute.",
-    date: "2026-11-24",
+    date: "2026-12-04",
     tag: "Marketing",
     relatedHref: "/seo-agency-orlando",
     relatedLabel: "See how we grow local businesses",
