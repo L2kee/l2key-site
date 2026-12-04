@@ -1,0 +1,648 @@
+{
+  "week": "2026-12-07",
+  "posts": [
+    {
+      "date": "2026-12-07",
+      "time": "08:00",
+      "id": "2026-12-07-ai-answer-first-page",
+      "kind": "value",
+      "topic": "Do it with AI",
+      "hook": "Page not quoted by AI? Step 3 flags weak spots.",
+      "why": "Google's new pages on AI search say only indexed pages are eligible. A page that opens each section with a clear answer is easier to quote.",
+      "src": "Search Engine Journal, Nov 30 2026, PPC Land, Nov 25 2026",
+      "steps": [
+        "Copy one service page from your site into your AI tool.",
+        "Ask it to rewrite each section so it opens with a one sentence answer, then adds the detail.",
+        "Ask it to flag every passage too long to quote on its own and shorten it."
+      ],
+      "take": "Clear answers up top help people and search.",
+      "label": "Step",
+      "say": [
+        "Page not quoted by AI? Step three flags weak spots!",
+        "Google's new pages on AI search say only indexed pages are eligible. A page that opens each section with a clear answer is easier to quote.",
+        "First, copy one service page from your site into your AI tool. That's the setup.",
+        "Next, ask it to rewrite each section so it opens with a one sentence answer, then adds the detail.",
+        "Then catch the weak spots. Ask it to flag every passage too long to quote on its own and shorten it.",
+        "Clear answers up top help people and search."
+      ],
+      "keyword": "ANSWER",
+      "prompt": "You are an SEO editor. Below is a page from my site. Rewrite each section so it opens with a one sentence direct answer, then adds the detail. Keep my facts and never invent any. Then list every passage that is too long to quote on its own and shorten it. Page [paste your page here]",
+      "captions": {
+        "facebook": "How to make your website easier for AI search to quote.\n\nPage not quoted by AI? Step 3 flags weak spots.\n\nGoogle's new pages on AI search say only indexed pages are eligible. A page that opens each section with a clear answer is easier to quote.\n\n3 steps.\n1. Copy one service page from your site into your AI tool.\n2. Ask it to rewrite each section so it opens with a one sentence answer, then adds the detail.\n3. Ask it to flag every passage too long to quote on its own and shorten it.\n\nClear answers up top help people and search.\n\nWant the exact prompt? Follow EVOGENCY and message us the word ANSWER. We'll send it to you.\n\n#AITools #SEO #SmallBusiness #AISearch",
+        "instagram": "How to make your website easier for AI search to quote.\n\nPage not quoted by AI? Step 3 flags weak spots.\n\nGoogle's new pages on AI search say only indexed pages are eligible. A page that opens each section with a clear answer is easier to quote.\n\n3 steps.\n1. Copy one service page from your site into your AI tool.\n2. Ask it to rewrite each section so it opens with a one sentence answer, then adds the detail.\n3. Ask it to flag every passage too long to quote on its own and shorten it.\n\nClear answers up top help people and search.\n\nWant the exact prompt? Follow @evogencyglobal and DM us the word ANSWER. We'll send it to you.\n\n#AITools #SEO #SmallBusiness #AISearch",
+        "tiktok": "How to make your website easier for AI search to quote.\n\nPage not quoted by AI? Step 3 flags weak spots.\n\nWatch for 3 steps.\n\nWant the exact prompt? Follow and DM us ANSWER.\n\n#AITools #SEO #SmallBusiness #AISearch"
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "time": "12:30",
+      "id": "2026-12-07-radical-candor-too-nice",
+      "kind": "value",
+      "topic": "People skills",
+      "hook": "Too nice to help? The third step is candor.",
+      "why": "Kim Scott's Radical Candor says great feedback cares personally and challenges directly. Being too nice leaves people stuck.",
+      "src": "Radical Candor, Kim Scott",
+      "steps": [
+        "Pick one piece of feedback you have been holding back to keep the peace.",
+        "Say one thing you value in the person, then name the problem directly.",
+        "Ask AI to check your draft and flag any line that turns cruel or too soft."
+      ],
+      "take": "Care first, then say the hard part.",
+      "label": "Do this",
+      "say": [
+        "Too nice to help? The third step is candor!",
+        "Kim Scott's Radical Candor says great feedback cares personally and challenges directly. Being too nice leaves people stuck.",
+        "Start by picking one piece of feedback you have been holding back to keep the peace. Small, and honest.",
+        "Next, say one thing you value in the person, then name the problem directly.",
+        "Last comes the candor check. Ask AI to flag any line in your draft that turns cruel or too soft.",
+        "Care first, then say the hard part."
+      ],
+      "captions": {
+        "facebook": "How to give honest feedback without being harsh.\n\nToo nice to help? The third step is candor.\n\nKim Scott's Radical Candor says great feedback cares personally and challenges directly. Being too nice leaves people stuck.\n\n3 steps.\n1. Pick one piece of feedback you have been holding back to keep the peace.\n2. Say one thing you value in the person, then name the problem directly.\n3. Ask AI to check your draft and flag any line that turns cruel or too soft.\n\nCare first, then say the hard part.\n\nFollow EVOGENCY for daily AI skills and people skills. Save this so you have it when you need it.\n\n#PeopleSkills #Leadership #Feedback #Communication",
+        "instagram": "How to give honest feedback without being harsh.\n\nToo nice to help? The third step is candor.\n\nKim Scott's Radical Candor says great feedback cares personally and challenges directly. Being too nice leaves people stuck.\n\n3 steps.\n1. Pick one piece of feedback you have been holding back to keep the peace.\n2. Say one thing you value in the person, then name the problem directly.\n3. Ask AI to check your draft and flag any line that turns cruel or too soft.\n\nCare first, then say the hard part.\n\nFollow @evogencyglobal for daily AI skills and people skills. Save this so you have it when you need it.\n\n#PeopleSkills #Leadership #Feedback #Communication",
+        "tiktok": "How to give honest feedback without being harsh.\n\nToo nice to help? The third step is candor.\n\nWatch for 3 steps.\n\nFollow for daily AI skills and people skills.\n\n#PeopleSkills #Leadership #Feedback #Communication"
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "time": "19:00",
+      "id": "2026-12-07-anthropic-delays-next-model",
+      "kind": "value",
+      "topic": "AI news",
+      "hook": "Anthropic delays its next model. Point 3 is your move.",
+      "why": "On Nov 30 Anthropic CEO Dario Amodei said training of its next model moves to at least January for more security work. He calls it a precaution, not a response to an incident.",
+      "src": "Al Jazeera, Nov 30 2026, AP via SecurityWeek, Dec 1 2026",
+      "steps": [
+        "Amodei also published an essay asking for government oversight and mandatory independent testing of top models.",
+        "If safety progress falls short by January, the delay extends, according to those reports.",
+        "Build on the tools that work today instead of waiting for the next model."
+      ],
+      "take": "Don't wait on a model that is months out.",
+      "label": "What it means",
+      "say": [
+        "Anthropic delays its next model! Point three is your move.",
+        "On November thirtieth, Anthropic's CEO said training of the next model moves to at least January for more security work. He calls it a precaution, not a response to an incident.",
+        "First, he also published an essay asking for government oversight and mandatory independent testing of top models. Big ask.",
+        "Next, if safety progress falls short by January, the delay extends, according to those reports.",
+        "Here's your move. Build on the tools that work today instead of waiting for the next model.",
+        "Don't wait on a model that is months out."
+      ],
+      "captions": {
+        "facebook": "Anthropic delays its next AI model, what it means.\n\nAnthropic delays its next model. Point 3 is your move.\n\nOn Nov 30 Anthropic CEO Dario Amodei said training of its next model moves to at least January for more security work. He calls it a precaution, not a response to an incident.\n\n3 steps.\n1. Amodei also published an essay asking for government oversight and mandatory independent testing of top models.\n2. If safety progress falls short by January, the delay extends, according to those reports.\n3. Build on the tools that work today instead of waiting for the next model.\n\nDon't wait on a model that is months out.\n\nFollow EVOGENCY for daily AI skills and people skills. Save this so you have it when you need it.\n\n#AINews #Anthropic #AITools #Business",
+        "instagram": "Anthropic delays its next AI model, what it means.\n\nAnthropic delays its next model. Point 3 is your move.\n\nOn Nov 30 Anthropic CEO Dario Amodei said training of its next model moves to at least January for more security work. He calls it a precaution, not a response to an incident.\n\n3 steps.\n1. Amodei also published an essay asking for government oversight and mandatory independent testing of top models.\n2. If safety progress falls short by January, the delay extends, according to those reports.\n3. Build on the tools that work today instead of waiting for the next model.\n\nDon't wait on a model that is months out.\n\nFollow @evogencyglobal for daily AI skills and people skills. Save this so you have it when you need it.\n\n#AINews #Anthropic #AITools #Business",
+        "tiktok": "Anthropic delays its next AI model, what it means.\n\nAnthropic delays its next model. Point 3 is your move.\n\nWatch for 3 steps.\n\nFollow for daily AI skills and people skills.\n\n#AINews #Anthropic #AITools #Business"
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "time": "08:00",
+      "id": "2026-12-08-ai-account-recovery-plan",
+      "kind": "value",
+      "topic": "Do it with AI",
+      "hook": "Locked out of Google? Step 3 is your backup plan.",
+      "why": "A developer's Google account was disabled on Nov 28 and Google later called it a false positive. A recovery plan beats panic.",
+      "src": "Android Headlines, Nov 29 2026, ShiftDelete.Net, Nov 30 2026",
+      "steps": [
+        "List the accounts your business depends on, like email, domain, ads, and hosting.",
+        "Paste the list into your AI tool and ask for the recovery options for each one.",
+        "Ask for a checklist of backup logins and who to contact, then save a copy offline."
+      ],
+      "take": "Never paste a password into AI.",
+      "label": "Step",
+      "say": [
+        "Locked out of Google? Step three is your backup plan!",
+        "A developer's Google account was disabled on November twenty eighth, and Google later called it a false positive. A recovery plan beats panic.",
+        "First, list the accounts your business depends on, like email, domain, ads, and hosting. Easy.",
+        "Next, paste the list into your AI tool and ask for the recovery options for each one.",
+        "On to the backup plan. Ask for a checklist of backup logins and who to contact, then save a copy offline.",
+        "Never paste a password into AI."
+      ],
+      "keyword": "RECOVERY",
+      "prompt": "Below is a list of the accounts my business depends on. For each one, tell me the recovery options, the backup login I should set up, and who to contact if I get locked out. Then put it all in one checklist ordered by what hurts most to lose. Never ask for my passwords. My accounts [list them here]",
+      "captions": {
+        "facebook": "How to make an account recovery plan for your business.\n\nLocked out of Google? Step 3 is your backup plan.\n\nA developer's Google account was disabled on Nov 28 and Google later called it a false positive. A recovery plan beats panic.\n\n3 steps.\n1. List the accounts your business depends on, like email, domain, ads, and hosting.\n2. Paste the list into your AI tool and ask for the recovery options for each one.\n3. Ask for a checklist of backup logins and who to contact, then save a copy offline.\n\nNever paste a password into AI.\n\nWant the exact prompt? Follow EVOGENCY and message us the word RECOVERY. We'll send it to you.\n\n#AITools #Security #SmallBusiness #Productivity",
+        "instagram": "How to make an account recovery plan for your business.\n\nLocked out of Google? Step 3 is your backup plan.\n\nA developer's Google account was disabled on Nov 28 and Google later called it a false positive. A recovery plan beats panic.\n\n3 steps.\n1. List the accounts your business depends on, like email, domain, ads, and hosting.\n2. Paste the list into your AI tool and ask for the recovery options for each one.\n3. Ask for a checklist of backup logins and who to contact, then save a copy offline.\n\nNever paste a password into AI.\n\nWant the exact prompt? Follow @evogencyglobal and DM us the word RECOVERY. We'll send it to you.\n\n#AITools #Security #SmallBusiness #Productivity",
+        "tiktok": "How to make an account recovery plan for your business.\n\nLocked out of Google? Step 3 is your backup plan.\n\nWatch for 3 steps.\n\nWant the exact prompt? Follow and DM us RECOVERY.\n\n#AITools #Security #SmallBusiness #Productivity"
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "time": "12:30",
+      "id": "2026-12-08-ty-1-0-python-types",
+      "kind": "value",
+      "topic": "Tool drop",
+      "hook": "Python checks in a blink. Step 3 is your editor.",
+      "why": "ty 1.0 from Astral is a Python type checker and language server written in Rust. Astral says OpenAI saw a median 24 times speedup after moving to it.",
+      "src": "astral.sh, Dec 1 2026",
+      "steps": [
+        "Install it with uv tool install ty@latest.",
+        "Run ty check on a file and read the errors it finds.",
+        "Add the ty VS Code extension so the checks run in your editor."
+      ],
+      "take": "Astral recommends it for production use, so read the docs first.",
+      "label": "How to use it",
+      "say": [
+        "Python checks in a blink! Step three is your editor.",
+        "ty one point oh from Astral is a Python type checker and language server written in Rust. Astral says OpenAI saw a median twenty four times speedup after moving to it.",
+        "First, install it with uv tool install ty at latest. That's the setup.",
+        "Next, run ty check on a file and read the errors it finds.",
+        "Finally, the editor. Add the ty VS Code extension so the checks run as you work.",
+        "Astral recommends it for production use, so read the docs first."
+      ],
+      "captions": {
+        "facebook": "Fast Python type checker, free to try.\n\nPython checks in a blink. Step 3 is your editor.\n\nty 1.0 from Astral is a Python type checker and language server written in Rust. Astral says OpenAI saw a median 24 times speedup after moving to it.\n\n3 steps.\n1. Install it with uv tool install ty@latest.\n2. Run ty check on a file and read the errors it finds.\n3. Add the ty VS Code extension so the checks run in your editor.\n\nAstral recommends it for production use, so read the docs first.\n\nFollow EVOGENCY for daily AI skills and people skills. Save this so you have it when you need it.\n\n#Python #Developer #Rust #Coding",
+        "instagram": "Fast Python type checker, free to try.\n\nPython checks in a blink. Step 3 is your editor.\n\nty 1.0 from Astral is a Python type checker and language server written in Rust. Astral says OpenAI saw a median 24 times speedup after moving to it.\n\n3 steps.\n1. Install it with uv tool install ty@latest.\n2. Run ty check on a file and read the errors it finds.\n3. Add the ty VS Code extension so the checks run in your editor.\n\nAstral recommends it for production use, so read the docs first.\n\nFollow @evogencyglobal for daily AI skills and people skills. Save this so you have it when you need it.\n\n#Python #Developer #Rust #Coding",
+        "tiktok": "Fast Python type checker, free to try.\n\nPython checks in a blink. Step 3 is your editor.\n\nWatch for 3 steps.\n\nFollow for daily AI skills and people skills.\n\n#Python #Developer #Rust #Coding"
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "time": "19:00",
+      "id": "2026-12-08-amazon-ergo-open-weights",
+      "kind": "value",
+      "topic": "AI news",
+      "hook": "Amazon's Ergo is open weights. Fact 3 is the catch.",
+      "why": "On Dec 1 Amazon announced Ergo, a coding and agent model it calls open weights. Amazon reports $1.41 per task on its own test, against $1.58 for Kimi K3.1 Pro.",
+      "src": "Amazon, Dec 1 2026, India Today, Dec 2 2026",
+      "steps": [
+        "Amazon says Ergo ranks first among US open weights models on Terminal Bench 4.0 at 46.2%.",
+        "Most benchmark numbers are Amazon's own runs, so treat them as claims.",
+        "The page does not state license terms and some developers dispute the open label, so read it first."
+      ],
+      "take": "Open weights is not the same as free for any use.",
+      "label": "What it means",
+      "say": [
+        "Amazon's Ergo is open weights! Fact three is the catch.",
+        "On December first, Amazon announced Ergo, a coding and agent model it calls open weights. Amazon reports one dollar forty one per task on its own test, against one fifty eight for Kimi K three point one Pro.",
+        "First, Amazon says Ergo ranks first among US open weights models on Terminal Bench four point oh, at forty six point two percent. Big claim.",
+        "Next, most benchmark numbers are Amazon's own runs, so treat them as claims.",
+        "Here comes the catch. The page does not state license terms and some developers dispute the open label, so read it first.",
+        "Open weights is not the same as free for any use."
+      ],
+      "captions": {
+        "facebook": "Amazon Ergo open weights coding model, explained.\n\nAmazon's Ergo is open weights. Fact 3 is the catch.\n\nOn Dec 1 Amazon announced Ergo, a coding and agent model it calls open weights. Amazon reports $1.41 per task on its own test, against $1.58 for Kimi K3.1 Pro.\n\n3 steps.\n1. Amazon says Ergo ranks first among US open weights models on Terminal Bench 4.0 at 46.2%.\n2. Most benchmark numbers are Amazon's own runs, so treat them as claims.\n3. The page does not state license terms and some developers dispute the open label, so read it first.\n\nOpen weights is not the same as free for any use.\n\nFollow EVOGENCY for daily AI skills and people skills. Save this so you have it when you need it.\n\n#AINews #Amazon #OpenSource #Developer",
+        "instagram": "Amazon Ergo open weights coding model, explained.\n\nAmazon's Ergo is open weights. Fact 3 is the catch.\n\nOn Dec 1 Amazon announced Ergo, a coding and agent model it calls open weights. Amazon reports $1.41 per task on its own test, against $1.58 for Kimi K3.1 Pro.\n\n3 steps.\n1. Amazon says Ergo ranks first among US open weights models on Terminal Bench 4.0 at 46.2%.\n2. Most benchmark numbers are Amazon's own runs, so treat them as claims.\n3. The page does not state license terms and some developers dispute the open label, so read it first.\n\nOpen weights is not the same as free for any use.\n\nFollow @evogencyglobal for daily AI skills and people skills. Save this so you have it when you need it.\n\n#AINews #Amazon #OpenSource #Developer",
+        "tiktok": "Amazon Ergo open weights coding model, explained.\n\nAmazon's Ergo is open weights. Fact 3 is the catch.\n\nWatch for 3 steps.\n\nFollow for daily AI skills and people skills.\n\n#AINews #Amazon #OpenSource #Developer"
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "time": "08:00",
+      "id": "2026-12-09-ai-review-themes-replies",
+      "kind": "value",
+      "topic": "Do it with AI",
+      "hook": "Reviews piling up? Step 3 writes every reply.",
+      "why": "Reviews hold clues about what customers love and what annoys them. AI can sort a month of them into themes in minutes.",
+      "src": "",
+      "steps": [
+        "Copy your last month of customer reviews into one document.",
+        "Ask your AI tool to group them into themes and count how often each one shows up.",
+        "Ask it for a three line reply template for each theme, then personalize each reply before you post."
+      ],
+      "take": "Templates save time, your name makes it real.",
+      "label": "Step",
+      "say": [
+        "Reviews piling up? Step three writes every reply!",
+        "Reviews hold clues about what customers love and what annoys them. AI can sort a month of them into themes in minutes.",
+        "Kick off by copying your last month of customer reviews into one document. Quick, and it works.",
+        "Next, ask your AI tool to group them into themes and count how often each one shows up.",
+        "Time for the replies. Ask for a three line reply template for each theme, then personalize each one before you post.",
+        "Templates save time, your name makes it real."
+      ],
+      "keyword": "THEMES",
+      "prompt": "Below are my last month of customer reviews. Group them into themes and note how often each theme shows up. Then write a three line reply template for each theme that thanks the customer, answers the point, and invites them back. Use [brackets] for the name and any detail I add before posting. Reviews [paste them here]",
+      "captions": {
+        "facebook": "How to reply to customer reviews faster with AI.\n\nReviews piling up? Step 3 writes every reply.\n\nReviews hold clues about what customers love and what annoys them. AI can sort a month of them into themes in minutes.\n\n3 steps.\n1. Copy your last month of customer reviews into one document.\n2. Ask your AI tool to group them into themes and count how often each one shows up.\n3. Ask it for a three line reply template for each theme, then personalize each reply before you post.\n\nTemplates save time, your name makes it real.\n\nWant the exact prompt? Follow EVOGENCY and message us the word THEMES. We'll send it to you.\n\n#AITools #SmallBusiness #Reviews #Productivity",
+        "instagram": "How to reply to customer reviews faster with AI.\n\nReviews piling up? Step 3 writes every reply.\n\nReviews hold clues about what customers love and what annoys them. AI can sort a month of them into themes in minutes.\n\n3 steps.\n1. Copy your last month of customer reviews into one document.\n2. Ask your AI tool to group them into themes and count how often each one shows up.\n3. Ask it for a three line reply template for each theme, then personalize each reply before you post.\n\nTemplates save time, your name makes it real.\n\nWant the exact prompt? Follow @evogencyglobal and DM us the word THEMES. We'll send it to you.\n\n#AITools #SmallBusiness #Reviews #Productivity",
+        "tiktok": "How to reply to customer reviews faster with AI.\n\nReviews piling up? Step 3 writes every reply.\n\nWatch for 3 steps.\n\nWant the exact prompt? Follow and DM us THEMES.\n\n#AITools #SmallBusiness #Reviews #Productivity"
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "time": "12:30",
+      "id": "2026-12-09-difficult-conversations-intent-impact",
+      "kind": "value",
+      "topic": "People skills",
+      "hook": "I didn't mean it. Step 3 fixes the impact.",
+      "why": "Stone, Patton, and Heen say we judge ourselves by our intent and others by their impact. Saying you meant well does not repair the damage.",
+      "src": "Difficult Conversations, Douglas Stone, Bruce Patton, and Sheila Heen",
+      "steps": [
+        "Before you defend yourself, say what you think the other person lost or felt.",
+        "Share your intent in one short line, after you have named the impact.",
+        "Ask AI to roleplay the other person and test whether your apology lands."
+      ],
+      "take": "Name the impact first, then explain your intent.",
+      "label": "Do this",
+      "say": [
+        "I didn't mean it! Step three fixes the impact.",
+        "Stone, Patton, and Heen say we judge ourselves by our intent and others by their impact. Saying you meant well does not repair the damage.",
+        "Begin before you defend yourself. Say what you think the other person lost or felt. That's the hard one.",
+        "Then share your intent in one short line, after you have named the impact.",
+        "Last comes the test. Ask AI to roleplay the other person and check whether your apology lands.",
+        "Name the impact first, then explain your intent."
+      ],
+      "captions": {
+        "facebook": "How to apologize when you did not mean to hurt someone.\n\nI didn't mean it. Step 3 fixes the impact.\n\nStone, Patton, and Heen say we judge ourselves by our intent and others by their impact. Saying you meant well does not repair the damage.\n\n3 steps.\n1. Before you defend yourself, say what you think the other person lost or felt.\n2. Share your intent in one short line, after you have named the impact.\n3. Ask AI to roleplay the other person and test whether your apology lands.\n\nName the impact first, then explain your intent.\n\nFollow EVOGENCY for daily AI skills and people skills. Save this so you have it when you need it.\n\n#PeopleSkills #Communication #Leadership #Trust",
+        "instagram": "How to apologize when you did not mean to hurt someone.\n\nI didn't mean it. Step 3 fixes the impact.\n\nStone, Patton, and Heen say we judge ourselves by our intent and others by their impact. Saying you meant well does not repair the damage.\n\n3 steps.\n1. Before you defend yourself, say what you think the other person lost or felt.\n2. Share your intent in one short line, after you have named the impact.\n3. Ask AI to roleplay the other person and test whether your apology lands.\n\nName the impact first, then explain your intent.\n\nFollow @evogencyglobal for daily AI skills and people skills. Save this so you have it when you need it.\n\n#PeopleSkills #Communication #Leadership #Trust",
+        "tiktok": "How to apologize when you did not mean to hurt someone.\n\nI didn't mean it. Step 3 fixes the impact.\n\nWatch for 3 steps.\n\nFollow for daily AI skills and people skills.\n\n#PeopleSkills #Communication #Leadership #Trust"
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "time": "19:00",
+      "id": "2026-12-09-instagram-unlabeled-ai-reach",
+      "kind": "value",
+      "topic": "AI news",
+      "hook": "Instagram limits unlabeled AI. Point 3 is the fix.",
+      "why": "Instagram began rolling out a rule on Dec 2. Realistic AI photos, video, and audio without an AI label are no longer eligible for recommendations.",
+      "src": "TechCrunch, Dec 2 2026, NetInfluencer, Dec 2 2026, Social Samosa, Dec 3 2026",
+      "steps": [
+        "The rule covers realistic AI content. Cartoons, stylized art, and minor edits like filters are exempt.",
+        "Accounts that keep skipping the label can lose recommendations across the whole profile.",
+        "Label realistic AI posts before you publish, since outlets report proactive labels do not reduce reach."
+      ],
+      "take": "Label first, post second.",
+      "label": "What it means",
+      "say": [
+        "Instagram limits unlabeled AI! Point three is the fix.",
+        "Instagram began rolling out a rule on December second. Realistic AI photos, video, and audio without an AI label are no longer eligible for recommendations.",
+        "First, the rule covers realistic AI content. Cartoons, stylized art, and minor edits like filters are exempt.",
+        "Next, accounts that keep skipping the label can lose recommendations across the whole profile.",
+        "Now the fix. Label realistic AI posts before you publish, since outlets report proactive labels do not reduce reach.",
+        "Label first, post second."
+      ],
+      "captions": {
+        "facebook": "Instagram AI label rule, what creators should do.\n\nInstagram limits unlabeled AI. Point 3 is the fix.\n\nInstagram began rolling out a rule on Dec 2. Realistic AI photos, video, and audio without an AI label are no longer eligible for recommendations.\n\n3 steps.\n1. The rule covers realistic AI content. Cartoons, stylized art, and minor edits like filters are exempt.\n2. Accounts that keep skipping the label can lose recommendations across the whole profile.\n3. Label realistic AI posts before you publish, since outlets report proactive labels do not reduce reach.\n\nLabel first, post second.\n\nFollow EVOGENCY for daily AI skills and people skills. Save this so you have it when you need it.\n\n#AINews #Instagram #Creators #SocialMedia",
+        "instagram": "Instagram AI label rule, what creators should do.\n\nInstagram limits unlabeled AI. Point 3 is the fix.\n\nInstagram began rolling out a rule on Dec 2. Realistic AI photos, video, and audio without an AI label are no longer eligible for recommendations.\n\n3 steps.\n1. The rule covers realistic AI content. Cartoons, stylized art, and minor edits like filters are exempt.\n2. Accounts that keep skipping the label can lose recommendations across the whole profile.\n3. Label realistic AI posts before you publish, since outlets report proactive labels do not reduce reach.\n\nLabel first, post second.\n\nFollow @evogencyglobal for daily AI skills and people skills. Save this so you have it when you need it.\n\n#AINews #Instagram #Creators #SocialMedia",
+        "tiktok": "Instagram AI label rule, what creators should do.\n\nInstagram limits unlabeled AI. Point 3 is the fix.\n\nWatch for 3 steps.\n\nFollow for daily AI skills and people skills.\n\n#AINews #Instagram #Creators #SocialMedia"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "time": "08:00",
+      "id": "2026-12-10-ai-docstring-unit-tests",
+      "kind": "value",
+      "topic": "Do it with AI",
+      "hook": "Untested code? Step 3 writes the safety net.",
+      "why": "A function with a docstring and tests is easier to trust and easier to change later. AI can draft both in minutes and you check the result.",
+      "src": "",
+      "steps": [
+        "Paste one function you wrote into your AI tool.",
+        "Ask it to write a clear docstring and list the edge cases it can see.",
+        "Ask for three unit tests that cover those edge cases, then run them yourself."
+      ],
+      "take": "Run the tests yourself before you trust them.",
+      "label": "Step",
+      "say": [
+        "Untested code? Step three writes the safety net!",
+        "A function with a docstring and tests is easier to trust and easier to change later. AI can draft both in minutes and you check the result.",
+        "First, paste one function you wrote into your AI tool. That's the easy part.",
+        "Next, ask it to write a clear docstring and list the edge cases it can see.",
+        "Then the safety net. Ask for three unit tests that cover those edge cases, then run them yourself.",
+        "Run the tests yourself before you trust them."
+      ],
+      "keyword": "TESTS",
+      "prompt": "You are a careful senior developer. Below is a function I wrote in [language]. Write a clear docstring for it, list the edge cases you can see, and write three unit tests in [test framework] that cover them. Do not change the function. If anything is unclear, ask me first. My function [paste it here]",
+      "captions": {
+        "facebook": "How to write unit tests with AI.\n\nUntested code? Step 3 writes the safety net.\n\nA function with a docstring and tests is easier to trust and easier to change later. AI can draft both in minutes and you check the result.\n\n3 steps.\n1. Paste one function you wrote into your AI tool.\n2. Ask it to write a clear docstring and list the edge cases it can see.\n3. Ask for three unit tests that cover those edge cases, then run them yourself.\n\nRun the tests yourself before you trust them.\n\nWant the exact prompt? Follow EVOGENCY and message us the word TESTS. We'll send it to you.\n\n#AITools #Coding #Developer #Testing",
+        "instagram": "How to write unit tests with AI.\n\nUntested code? Step 3 writes the safety net.\n\nA function with a docstring and tests is easier to trust and easier to change later. AI can draft both in minutes and you check the result.\n\n3 steps.\n1. Paste one function you wrote into your AI tool.\n2. Ask it to write a clear docstring and list the edge cases it can see.\n3. Ask for three unit tests that cover those edge cases, then run them yourself.\n\nRun the tests yourself before you trust them.\n\nWant the exact prompt? Follow @evogencyglobal and DM us the word TESTS. We'll send it to you.\n\n#AITools #Coding #Developer #Testing",
+        "tiktok": "How to write unit tests with AI.\n\nUntested code? Step 3 writes the safety net.\n\nWatch for 3 steps.\n\nWant the exact prompt? Follow and DM us TESTS.\n\n#AITools #Coding #Developer #Testing"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "time": "12:30",
+      "id": "2026-12-10-rex-terminal-keeps-running",
+      "kind": "value",
+      "topic": "Tool drop",
+      "hook": "Lid closed, jobs running. The third step is your phone.",
+      "why": "Rex is a free terminal app from Superlogical with no account needed. Its sessions run on a server, so they keep going when you disconnect.",
+      "src": "superlogical.com, Dec 3 2026",
+      "steps": [
+        "Download the Mac app, which needs macOS 15 or later.",
+        "Put Rex Server on the machine where your work runs and connect over SSH or Tailscale.",
+        "Open Rex on iPhone or iPad to check a long job or answer an agent waiting on you."
+      ],
+      "take": "Superlogical says Rex has no telemetry and is free.",
+      "label": "How to use it",
+      "say": [
+        "Lid closed, jobs running! The third step is your phone.",
+        "Rex is a free terminal app from Superlogical with no account needed. Its sessions run on a server, so they keep going when you disconnect.",
+        "First, download the Mac app, which needs macOS fifteen or later. That's the base.",
+        "Next, put Rex Server on the machine where your work runs and connect over SSH or Tailscale.",
+        "Last, your phone. Open Rex on iPhone or iPad to check a long job or answer an agent waiting on you.",
+        "Superlogical says Rex has no telemetry and is free."
+      ],
+      "captions": {
+        "facebook": "Free terminal app that keeps jobs running.\n\nLid closed, jobs running. The third step is your phone.\n\nRex is a free terminal app from Superlogical with no account needed. Its sessions run on a server, so they keep going when you disconnect.\n\n3 steps.\n1. Download the Mac app, which needs macOS 15 or later.\n2. Put Rex Server on the machine where your work runs and connect over SSH or Tailscale.\n3. Open Rex on iPhone or iPad to check a long job or answer an agent waiting on you.\n\nSuperlogical says Rex has no telemetry and is free.\n\nFollow EVOGENCY for daily AI skills and people skills. Save this so you have it when you need it.\n\n#Developer #Terminal #AIAgents #Productivity",
+        "instagram": "Free terminal app that keeps jobs running.\n\nLid closed, jobs running. The third step is your phone.\n\nRex is a free terminal app from Superlogical with no account needed. Its sessions run on a server, so they keep going when you disconnect.\n\n3 steps.\n1. Download the Mac app, which needs macOS 15 or later.\n2. Put Rex Server on the machine where your work runs and connect over SSH or Tailscale.\n3. Open Rex on iPhone or iPad to check a long job or answer an agent waiting on you.\n\nSuperlogical says Rex has no telemetry and is free.\n\nFollow @evogencyglobal for daily AI skills and people skills. Save this so you have it when you need it.\n\n#Developer #Terminal #AIAgents #Productivity",
+        "tiktok": "Free terminal app that keeps jobs running.\n\nLid closed, jobs running. The third step is your phone.\n\nWatch for 3 steps.\n\nFollow for daily AI skills and people skills.\n\n#Developer #Terminal #AIAgents #Productivity"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "time": "19:00",
+      "id": "2026-12-10-nsa-post-quantum-advisory",
+      "kind": "value",
+      "topic": "AI news",
+      "hook": "The NSA says move faster. Point 3 is your homework.",
+      "why": "In an advisory dated Dec 1, the NSA urged national security systems to speed up their move to post quantum cryptography. It cited recent AI discoveries, not a confirmed break.",
+      "src": "NSA, Dec 1 2026, CNBC, Dec 2 2026, The Quantum Insider, Dec 2 2026",
+      "steps": [
+        "The advisory is for national security systems and sets no new deadline.",
+        "CNBC reports the NSA does not call the findings an imminent or widespread threat.",
+        "Your homework is a list of where you use encryption and which vendors have a post quantum plan."
+      ],
+      "take": "No panic. Do the inventory.",
+      "label": "What it means",
+      "say": [
+        "The NSA says move faster! Point three is your homework.",
+        "In an advisory dated December first, the NSA urged national security systems to speed up their move to post quantum cryptography. It cited recent AI discoveries, not a confirmed break.",
+        "To start, the advisory is for national security systems and sets no new deadline.",
+        "Next, CNBC reports the NSA does not call the findings an imminent or widespread threat.",
+        "Here's the homework. Make a list of where you use encryption and which vendors have a post quantum plan.",
+        "No panic. Do the inventory."
+      ],
+      "captions": {
+        "facebook": "NSA post quantum encryption advisory, explained.\n\nThe NSA says move faster. Point 3 is your homework.\n\nIn an advisory dated Dec 1, the NSA urged national security systems to speed up their move to post quantum cryptography. It cited recent AI discoveries, not a confirmed break.\n\n3 steps.\n1. The advisory is for national security systems and sets no new deadline.\n2. CNBC reports the NSA does not call the findings an imminent or widespread threat.\n3. Your homework is a list of where you use encryption and which vendors have a post quantum plan.\n\nNo panic. Do the inventory.\n\nFollow EVOGENCY for daily AI skills and people skills. Save this so you have it when you need it.\n\n#AINews #Cybersecurity #Encryption #Business",
+        "instagram": "NSA post quantum encryption advisory, explained.\n\nThe NSA says move faster. Point 3 is your homework.\n\nIn an advisory dated Dec 1, the NSA urged national security systems to speed up their move to post quantum cryptography. It cited recent AI discoveries, not a confirmed break.\n\n3 steps.\n1. The advisory is for national security systems and sets no new deadline.\n2. CNBC reports the NSA does not call the findings an imminent or widespread threat.\n3. Your homework is a list of where you use encryption and which vendors have a post quantum plan.\n\nNo panic. Do the inventory.\n\nFollow @evogencyglobal for daily AI skills and people skills. Save this so you have it when you need it.\n\n#AINews #Cybersecurity #Encryption #Business",
+        "tiktok": "NSA post quantum encryption advisory, explained.\n\nThe NSA says move faster. Point 3 is your homework.\n\nWatch for 3 steps.\n\nFollow for daily AI skills and people skills.\n\n#AINews #Cybersecurity #Encryption #Business"
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "time": "08:00",
+      "id": "2026-12-11-ai-vendor-security-check",
+      "kind": "value",
+      "topic": "Do it with AI",
+      "hook": "Trust a vendor? Step 3 asks three smart questions.",
+      "why": "A vendor security page is written for lawyers. AI can turn it into plain points in a minute, and you decide whether to trust the vendor.",
+      "src": "",
+      "steps": [
+        "Copy the security or privacy page of a tool you use or plan to buy.",
+        "Ask AI for a plain English summary of how it protects your data.",
+        "Ask for three questions to send the vendor about anything vague, then send them."
+      ],
+      "take": "AI summarizes the page. You make the call.",
+      "label": "Step",
+      "say": [
+        "Trust a vendor? Step three asks three smart questions!",
+        "A vendor security page is written for lawyers. AI can turn it into plain points in a minute, and you decide whether to trust the vendor.",
+        "First, copy the security or privacy page of a tool you use or plan to buy. Easy.",
+        "Next, ask AI for a plain English summary of how it protects your data.",
+        "Last, the smart questions. Ask for three to send the vendor about anything vague, then send them.",
+        "AI summarizes the page. You make the call."
+      ],
+      "keyword": "VENDOR",
+      "prompt": "Below is the security page of a vendor I use or plan to buy from. Summarize in plain English how it protects my data, in 5 short points. Then write 3 questions I should ask the vendor about anything that is missing or vague. Do not assume anything the page does not say. Page [paste it here]",
+      "captions": {
+        "facebook": "How to check if a software vendor is secure.\n\nTrust a vendor? Step 3 asks three smart questions.\n\nA vendor security page is written for lawyers. AI can turn it into plain points in a minute, and you decide whether to trust the vendor.\n\n3 steps.\n1. Copy the security or privacy page of a tool you use or plan to buy.\n2. Ask AI for a plain English summary of how it protects your data.\n3. Ask for three questions to send the vendor about anything vague, then send them.\n\nAI summarizes the page. You make the call.\n\nWant the exact prompt? Follow EVOGENCY and message us the word VENDOR. We'll send it to you.\n\n#AITools #Security #SmallBusiness #Productivity",
+        "instagram": "How to check if a software vendor is secure.\n\nTrust a vendor? Step 3 asks three smart questions.\n\nA vendor security page is written for lawyers. AI can turn it into plain points in a minute, and you decide whether to trust the vendor.\n\n3 steps.\n1. Copy the security or privacy page of a tool you use or plan to buy.\n2. Ask AI for a plain English summary of how it protects your data.\n3. Ask for three questions to send the vendor about anything vague, then send them.\n\nAI summarizes the page. You make the call.\n\nWant the exact prompt? Follow @evogencyglobal and DM us the word VENDOR. We'll send it to you.\n\n#AITools #Security #SmallBusiness #Productivity",
+        "tiktok": "How to check if a software vendor is secure.\n\nTrust a vendor? Step 3 asks three smart questions.\n\nWatch for 3 steps.\n\nWant the exact prompt? Follow and DM us VENDOR.\n\n#AITools #Security #SmallBusiness #Productivity"
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "time": "12:30",
+      "id": "2026-12-11-rich-dad-work-to-learn",
+      "kind": "value",
+      "topic": "People skills",
+      "hook": "Paid but not growing? Step 3 picks your skill.",
+      "why": "Robert Kiyosaki's Rich Dad Poor Dad says to work to learn, not just to earn. A skill you build outlasts one paycheck.",
+      "src": "Rich Dad Poor Dad, Robert Kiyosaki",
+      "steps": [
+        "List the skills your job lets you practice, like selling, writing, or leading people.",
+        "Circle the one that would help you most in the next year.",
+        "Ask AI to build a 30 day practice plan for it using 20 minutes a day."
+      ],
+      "take": "Mindset only. Ask a professional about your own money.",
+      "label": "Do this",
+      "say": [
+        "Paid but not growing? Step three picks your skill!",
+        "Robert Kiyosaki's Rich Dad Poor Dad says to work to learn, not just to earn. A skill you build outlasts one paycheck.",
+        "Begin by listing the skills your job lets you practice, like selling, writing, or leading people. Simple.",
+        "Then circle the one that would help you most in the next year.",
+        "Time to put it to work. Ask AI to build a thirty day practice plan for it using twenty minutes a day.",
+        "Mindset only. Ask a professional about your own money."
+      ],
+      "captions": {
+        "facebook": "How to grow your skills at a job that only pays the bills.\n\nPaid but not growing? Step 3 picks your skill.\n\nRobert Kiyosaki's Rich Dad Poor Dad says to work to learn, not just to earn. A skill you build outlasts one paycheck.\n\n3 steps.\n1. List the skills your job lets you practice, like selling, writing, or leading people.\n2. Circle the one that would help you most in the next year.\n3. Ask AI to build a 30 day practice plan for it using 20 minutes a day.\n\nMindset only. Ask a professional about your own money.\n\nFollow EVOGENCY for daily AI skills and people skills. Save this so you have it when you need it.\n\n#PeopleSkills #MoneyMindset #CareerGrowth #RichDadPoorDad",
+        "instagram": "How to grow your skills at a job that only pays the bills.\n\nPaid but not growing? Step 3 picks your skill.\n\nRobert Kiyosaki's Rich Dad Poor Dad says to work to learn, not just to earn. A skill you build outlasts one paycheck.\n\n3 steps.\n1. List the skills your job lets you practice, like selling, writing, or leading people.\n2. Circle the one that would help you most in the next year.\n3. Ask AI to build a 30 day practice plan for it using 20 minutes a day.\n\nMindset only. Ask a professional about your own money.\n\nFollow @evogencyglobal for daily AI skills and people skills. Save this so you have it when you need it.\n\n#PeopleSkills #MoneyMindset #CareerGrowth #RichDadPoorDad",
+        "tiktok": "How to grow your skills at a job that only pays the bills.\n\nPaid but not growing? Step 3 picks your skill.\n\nWatch for 3 steps.\n\nFollow for daily AI skills and people skills.\n\n#PeopleSkills #MoneyMindset #CareerGrowth #RichDadPoorDad"
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "time": "19:00",
+      "id": "2026-12-11-search-console-ai-clicks",
+      "kind": "value",
+      "topic": "AI news",
+      "hook": "Google now counts AI clicks. Point 3 is the fix.",
+      "why": "On Dec 1 Google began reporting clicks and click through rate from AI Overviews and AI Mode in Search Console, next to impressions.",
+      "src": "The Next Web, Dec 2 2026",
+      "steps": [
+        "Open Search Console and find the new AI clicks and click through rate numbers.",
+        "AI Overviews and AI Mode are combined, with no queries or position yet.",
+        "Compare with normal clicks, then fix the titles on pages with impressions but few clicks."
+      ],
+      "take": "More AI metrics are due in the coming weeks.",
+      "label": "What it means",
+      "say": [
+        "Google now counts AI clicks! Point three is the fix.",
+        "On December first, Google began reporting clicks and click through rate from AI Overviews and AI Mode in Search Console, next to impressions.",
+        "First, open Search Console and find the new AI clicks and click through rate numbers.",
+        "Next, AI Overviews and AI Mode are combined, with no queries or position yet.",
+        "And the fix. Compare with normal clicks, then fix the titles on pages with impressions but few clicks.",
+        "More AI metrics are due in the coming weeks."
+      ],
+      "captions": {
+        "facebook": "Google Search Console AI clicks, how to read them.\n\nGoogle now counts AI clicks. Point 3 is the fix.\n\nOn Dec 1 Google began reporting clicks and click through rate from AI Overviews and AI Mode in Search Console, next to impressions.\n\n3 steps.\n1. Open Search Console and find the new AI clicks and click through rate numbers.\n2. AI Overviews and AI Mode are combined, with no queries or position yet.\n3. Compare with normal clicks, then fix the titles on pages with impressions but few clicks.\n\nMore AI metrics are due in the coming weeks.\n\nFollow EVOGENCY for daily AI skills and people skills. Save this so you have it when you need it.\n\n#AINews #SEO #Google #SmallBusiness",
+        "instagram": "Google Search Console AI clicks, how to read them.\n\nGoogle now counts AI clicks. Point 3 is the fix.\n\nOn Dec 1 Google began reporting clicks and click through rate from AI Overviews and AI Mode in Search Console, next to impressions.\n\n3 steps.\n1. Open Search Console and find the new AI clicks and click through rate numbers.\n2. AI Overviews and AI Mode are combined, with no queries or position yet.\n3. Compare with normal clicks, then fix the titles on pages with impressions but few clicks.\n\nMore AI metrics are due in the coming weeks.\n\nFollow @evogencyglobal for daily AI skills and people skills. Save this so you have it when you need it.\n\n#AINews #SEO #Google #SmallBusiness",
+        "tiktok": "Google Search Console AI clicks, how to read them.\n\nGoogle now counts AI clicks. Point 3 is the fix.\n\nWatch for 3 steps.\n\nFollow for daily AI skills and people skills.\n\n#AINews #SEO #Google #SmallBusiness"
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "time": "08:00",
+      "id": "2026-12-12-ai-svg-poster-no-design",
+      "kind": "value",
+      "topic": "Do it with AI",
+      "hook": "No design skills? Step 3 fixes the poster text.",
+      "why": "A coding AI can draw a poster as SVG code, and you can edit the result in a free editor. No image model needed.",
+      "src": "",
+      "steps": [
+        "Ask a coding AI to draw your poster as SVG code and describe the size, colors, and text.",
+        "Save the code as a .svg file and open it in a browser or an editor like Inkscape.",
+        "If text runs off the page, send the AI a screenshot and ask it to fix the spacing."
+      ],
+      "take": "SVG stays sharp at any size.",
+      "label": "Step",
+      "say": [
+        "No design skills? Step three fixes the poster text!",
+        "A coding AI can draw a poster as SVG code, and you can edit the result in a free editor. No image model needed.",
+        "First, ask a coding AI to draw your poster as SVG code, with the size, colors, and text. That's the draft.",
+        "Next, save the code as an SVG file and open it in a browser or an editor like Inkscape.",
+        "Last, the fix. If text runs off the page, send the AI a screenshot and ask it to fix the spacing.",
+        "SVG stays sharp at any size."
+      ],
+      "keyword": "SVGPOSTER",
+      "prompt": "You are a graphic designer who writes SVG code. Create a poster that is [size, like 1080 by 1350] for [event or topic]. Use these colors [list them]. Include the headline [your headline] and this text [your text]. Make sure no text runs outside the poster, and give me only the SVG code.",
+      "captions": {
+        "facebook": "How to make a poster with AI and no design skills.\n\nNo design skills? Step 3 fixes the poster text.\n\nA coding AI can draw a poster as SVG code, and you can edit the result in a free editor. No image model needed.\n\n3 steps.\n1. Ask a coding AI to draw your poster as SVG code and describe the size, colors, and text.\n2. Save the code as a .svg file and open it in a browser or an editor like Inkscape.\n3. If text runs off the page, send the AI a screenshot and ask it to fix the spacing.\n\nSVG stays sharp at any size.\n\nWant the exact prompt? Follow EVOGENCY and message us the word SVGPOSTER. We'll send it to you.\n\n#AITools #Design #SVG #Creators",
+        "instagram": "How to make a poster with AI and no design skills.\n\nNo design skills? Step 3 fixes the poster text.\n\nA coding AI can draw a poster as SVG code, and you can edit the result in a free editor. No image model needed.\n\n3 steps.\n1. Ask a coding AI to draw your poster as SVG code and describe the size, colors, and text.\n2. Save the code as a .svg file and open it in a browser or an editor like Inkscape.\n3. If text runs off the page, send the AI a screenshot and ask it to fix the spacing.\n\nSVG stays sharp at any size.\n\nWant the exact prompt? Follow @evogencyglobal and DM us the word SVGPOSTER. We'll send it to you.\n\n#AITools #Design #SVG #Creators",
+        "tiktok": "How to make a poster with AI and no design skills.\n\nNo design skills? Step 3 fixes the poster text.\n\nWatch for 3 steps.\n\nWant the exact prompt? Follow and DM us SVGPOSTER.\n\n#AITools #Design #SVG #Creators"
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "time": "12:30",
+      "id": "2026-12-12-prelude-9b-fully-open-model",
+      "kind": "value",
+      "topic": "Tool drop",
+      "hook": "Fully open AI model. Catch number 3 is no chat.",
+      "why": "OpenEuroLLM released Prelude 9B, a fully open base model. It ships with checkpoints, training data, code, and logs.",
+      "src": "openeurollm.eu, Dec 2026",
+      "steps": [
+        "It is a base model under Apache 2.0, trained on about 10 trillion tokens across 35 languages.",
+        "It works with transformers, vLLM, and SGLang, and the data, code, and logs are released.",
+        "It has no chat tuning, so fine tune it before you use it as an assistant."
+      ],
+      "take": "Built for developers and researchers, not for chatting yet.",
+      "label": "How to use it",
+      "say": [
+        "Fully open AI model! Catch number three is no chat.",
+        "OpenEuroLLM released Prelude 9B, a fully open base model. It ships with checkpoints, training data, code, and logs.",
+        "First, it is a base model under Apache two point oh, trained on about ten trillion tokens across thirty five languages.",
+        "Next, it works with transformers, vLLM, and SGLang, and the data, code, and logs are released.",
+        "Then the catch. It has no chat tuning, so fine tune it before you use it as an assistant.",
+        "Built for developers and researchers, not for chatting yet."
+      ],
+      "captions": {
+        "facebook": "Free open source AI model for developers.\n\nFully open AI model. Catch number 3 is no chat.\n\nOpenEuroLLM released Prelude 9B, a fully open base model. It ships with checkpoints, training data, code, and logs.\n\n3 steps.\n1. It is a base model under Apache 2.0, trained on about 10 trillion tokens across 35 languages.\n2. It works with transformers, vLLM, and SGLang, and the data, code, and logs are released.\n3. It has no chat tuning, so fine tune it before you use it as an assistant.\n\nBuilt for developers and researchers, not for chatting yet.\n\nFollow EVOGENCY for daily AI skills and people skills. Save this so you have it when you need it.\n\n#OpenSource #AIModels #Developer #Research",
+        "instagram": "Free open source AI model for developers.\n\nFully open AI model. Catch number 3 is no chat.\n\nOpenEuroLLM released Prelude 9B, a fully open base model. It ships with checkpoints, training data, code, and logs.\n\n3 steps.\n1. It is a base model under Apache 2.0, trained on about 10 trillion tokens across 35 languages.\n2. It works with transformers, vLLM, and SGLang, and the data, code, and logs are released.\n3. It has no chat tuning, so fine tune it before you use it as an assistant.\n\nBuilt for developers and researchers, not for chatting yet.\n\nFollow @evogencyglobal for daily AI skills and people skills. Save this so you have it when you need it.\n\n#OpenSource #AIModels #Developer #Research",
+        "tiktok": "Free open source AI model for developers.\n\nFully open AI model. Catch number 3 is no chat.\n\nWatch for 3 steps.\n\nFollow for daily AI skills and people skills.\n\n#OpenSource #AIModels #Developer #Research"
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "time": "19:00",
+      "id": "2026-12-12-minimax-m4-open-weight-promise",
+      "kind": "value",
+      "topic": "AI news",
+      "hook": "MiniMax M4 is called open. Fact 3 is no weights.",
+      "why": "MiniMax released M4 on Dec 3 through its API and paid plans. Its GitHub page calls it open weight but says the weights are coming soon.",
+      "src": "MiniMax GitHub page, read Dec 4 2026, TestingCatalog, Dec 3 2026",
+      "steps": [
+        "M4 has a 1M token context window, and the benchmark claims are MiniMax's own.",
+        "Coverage reports API prices of $0.80 per million input tokens and $3.10 per million output tokens.",
+        "No weights, license, or date are published yet, so open is a promise for now."
+      ],
+      "take": "Use the API today. Wait on the weights.",
+      "label": "What it means",
+      "say": [
+        "MiniMax M4 is called open! Fact three is no weights.",
+        "MiniMax released M4 on December third through its API and paid plans. Its GitHub page calls it open weight but says the weights are coming soon.",
+        "First, M4 has a one million token context window, and the benchmark claims are MiniMax's own.",
+        "Next, coverage reports API prices of eighty cents per million input tokens and three dollars ten per million output tokens.",
+        "Here's the catch. No weights, license, or date are published yet, so open is a promise for now.",
+        "Use the API today. Wait on the weights."
+      ],
+      "captions": {
+        "facebook": "MiniMax M4 open weight model, what is real.\n\nMiniMax M4 is called open. Fact 3 is no weights.\n\nMiniMax released M4 on Dec 3 through its API and paid plans. Its GitHub page calls it open weight but says the weights are coming soon.\n\n3 steps.\n1. M4 has a 1M token context window, and the benchmark claims are MiniMax's own.\n2. Coverage reports API prices of $0.80 per million input tokens and $3.10 per million output tokens.\n3. No weights, license, or date are published yet, so open is a promise for now.\n\nUse the API today. Wait on the weights.\n\nFollow EVOGENCY for daily AI skills and people skills. Save this so you have it when you need it.\n\n#AINews #MiniMax #OpenSource #AIModels",
+        "instagram": "MiniMax M4 open weight model, what is real.\n\nMiniMax M4 is called open. Fact 3 is no weights.\n\nMiniMax released M4 on Dec 3 through its API and paid plans. Its GitHub page calls it open weight but says the weights are coming soon.\n\n3 steps.\n1. M4 has a 1M token context window, and the benchmark claims are MiniMax's own.\n2. Coverage reports API prices of $0.80 per million input tokens and $3.10 per million output tokens.\n3. No weights, license, or date are published yet, so open is a promise for now.\n\nUse the API today. Wait on the weights.\n\nFollow @evogencyglobal for daily AI skills and people skills. Save this so you have it when you need it.\n\n#AINews #MiniMax #OpenSource #AIModels",
+        "tiktok": "MiniMax M4 open weight model, what is real.\n\nMiniMax M4 is called open. Fact 3 is no weights.\n\nWatch for 3 steps.\n\nFollow for daily AI skills and people skills.\n\n#AINews #MiniMax #OpenSource #AIModels"
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "time": "08:00",
+      "id": "2026-12-13-free-review-kit-follow-ups",
+      "kind": "promo",
+      "topic": "From us",
+      "hook": "Free review kit. The last step is the follow up.",
+      "why": "Busy customers forget to leave a Google review. The free 5 Star Review Kit gives home service pros 7 copy and paste messages to ask.",
+      "src": "",
+      "steps": [
+        "The 3 texts to send within 2 hours of a job.",
+        "An email for customers without a cell number, and a text for past customers.",
+        "2 follow ups that get the review without being annoying."
+      ],
+      "take": "Free for home service pros. Takes 2 minutes to set up.",
+      "label": "Inside",
+      "say": [
+        "Free review kit! The last step is the follow up.",
+        "Busy customers forget to leave a Google review. The free review kit gives home service pros seven copy and paste messages to ask.",
+        "Start with the three texts to send within two hours of a job.",
+        "Next, an email for customers without a cell number, and a text for past customers.",
+        "And the last step. Two follow ups that get the review without being annoying.",
+        "Free for home service pros. Takes two minutes to set up."
+      ],
+      "captions": {
+        "facebook": "Free Google review request templates for home service businesses.\n\nFree review kit. The last step is the follow up.\n\nBusy customers forget to leave a Google review. The free 5 Star Review Kit gives home service pros 7 copy and paste messages to ask.\n\nWhat's inside.\n1. The 3 texts to send within 2 hours of a job.\n2. An email for customers without a cell number, and a text for past customers.\n3. 2 follow ups that get the review without being annoying.\n\nFree for home service pros. Takes 2 minutes to set up.\n\nAbout us. EVOGENCY is an Orlando web design, SEO, and custom software studio. We build fast websites and AI agents for local businesses. Get the free kit at evogencyglobal.com/free-review-kit\n\n#GoogleReviews #HomeServices #SmallBusiness #Orlando",
+        "instagram": "Free Google review request templates for home service businesses.\n\nFree review kit. The last step is the follow up.\n\nBusy customers forget to leave a Google review. The free 5 Star Review Kit gives home service pros 7 copy and paste messages to ask.\n\nWhat's inside.\n1. The 3 texts to send within 2 hours of a job.\n2. An email for customers without a cell number, and a text for past customers.\n3. 2 follow ups that get the review without being annoying.\n\nFree for home service pros. Takes 2 minutes to set up.\n\nAbout us. EVOGENCY is an Orlando web design, SEO, and custom software studio. We build fast websites and AI agents for local businesses. Get the free kit at evogencyglobal.com/free-review-kit (link in bio)\n\n#GoogleReviews #HomeServices #SmallBusiness #Orlando",
+        "tiktok": "Free Google review request templates for home service businesses.\n\nFree review kit. The last step is the follow up.\n\nFree kit, link in bio.\n\n#GoogleReviews #HomeServices #SmallBusiness #Orlando"
+      },
+      "foot": "A free kit for home service pros"
+    },
+    {
+      "date": "2026-12-13",
+      "time": "12:30",
+      "id": "2026-12-13-extreme-ownership-one-fire",
+      "kind": "value",
+      "topic": "People skills",
+      "hook": "Too many fires? The third step picks one.",
+      "why": "Jocko Willink and Leif Babin say when everything hits at once, name the top problem, solve it, then move to the next.",
+      "src": "Extreme Ownership, Jocko Willink and Leif Babin",
+      "steps": [
+        "Write every problem on your plate in one list.",
+        "Pick the one that matters most right now and say it out loud.",
+        "Ask AI to turn it into a first step you can finish today, then work only on that."
+      ],
+      "take": "One problem at a time.",
+      "label": "Do this",
+      "say": [
+        "Too many fires? The third step picks one!",
+        "Jocko Willink and Leif Babin say when everything hits at once, name the top problem, solve it, then move to the next.",
+        "Start by writing every problem on your plate in one list. Ugly is fine.",
+        "Then pick the one that matters most right now and say it out loud.",
+        "Then let AI shrink it. Ask AI to turn it into a first step you can finish today, then work only on that.",
+        "One problem at a time."
+      ],
+      "captions": {
+        "facebook": "How to handle too many problems at once.\n\nToo many fires? The third step picks one.\n\nJocko Willink and Leif Babin say when everything hits at once, name the top problem, solve it, then move to the next.\n\n3 steps.\n1. Write every problem on your plate in one list.\n2. Pick the one that matters most right now and say it out loud.\n3. Ask AI to turn it into a first step you can finish today, then work only on that.\n\nOne problem at a time.\n\nFollow EVOGENCY for daily AI skills and people skills. Save this so you have it when you need it.\n\n#PeopleSkills #Leadership #Productivity #Focus",
+        "instagram": "How to handle too many problems at once.\n\nToo many fires? The third step picks one.\n\nJocko Willink and Leif Babin say when everything hits at once, name the top problem, solve it, then move to the next.\n\n3 steps.\n1. Write every problem on your plate in one list.\n2. Pick the one that matters most right now and say it out loud.\n3. Ask AI to turn it into a first step you can finish today, then work only on that.\n\nOne problem at a time.\n\nFollow @evogencyglobal for daily AI skills and people skills. Save this so you have it when you need it.\n\n#PeopleSkills #Leadership #Productivity #Focus",
+        "tiktok": "How to handle too many problems at once.\n\nToo many fires? The third step picks one.\n\nWatch for 3 steps.\n\nFollow for daily AI skills and people skills.\n\n#PeopleSkills #Leadership #Productivity #Focus"
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "time": "19:00",
+      "id": "2026-12-13-ai-long-thread-decision-tip",
+      "kind": "value",
+      "topic": "AI tip",
+      "hook": "Long email chain? Step 3 gives you the decision.",
+      "why": "Long threads hide the one thing someone has to decide. AI can pull it out in under a minute and you check it against the thread.",
+      "src": "",
+      "steps": [
+        "Paste the whole email or chat thread into your AI tool.",
+        "Ask it to list who said what and what is still unanswered.",
+        "Ask what decision is needed, plus a two sentence reply to move it forward."
+      ],
+      "take": "Remove private details before you paste.",
+      "label": "Try this",
+      "say": [
+        "Long email chain? Step three gives you the decision!",
+        "Long threads hide the one thing someone has to decide. AI can pull it out in under a minute and you check it against the thread.",
+        "Begin by pasting the whole email or chat thread into your AI tool. Done.",
+        "Next, ask it to list who said what and what is still unanswered.",
+        "Finally, the decision. Ask what decision is needed, plus a two sentence reply to move it forward.",
+        "Remove private details before you paste."
+      ],
+      "captions": {
+        "facebook": "How to summarize a long email thread with AI.\n\nLong email chain? Step 3 gives you the decision.\n\nLong threads hide the one thing someone has to decide. AI can pull it out in under a minute and you check it against the thread.\n\n3 steps.\n1. Paste the whole email or chat thread into your AI tool.\n2. Ask it to list who said what and what is still unanswered.\n3. Ask what decision is needed, plus a two sentence reply to move it forward.\n\nRemove private details before you paste.\n\nFollow EVOGENCY for daily AI skills and people skills. Save this so you have it when you need it.\n\n#AITools #AITips #Productivity #Email",
+        "instagram": "How to summarize a long email thread with AI.\n\nLong email chain? Step 3 gives you the decision.\n\nLong threads hide the one thing someone has to decide. AI can pull it out in under a minute and you check it against the thread.\n\n3 steps.\n1. Paste the whole email or chat thread into your AI tool.\n2. Ask it to list who said what and what is still unanswered.\n3. Ask what decision is needed, plus a two sentence reply to move it forward.\n\nRemove private details before you paste.\n\nFollow @evogencyglobal for daily AI skills and people skills. Save this so you have it when you need it.\n\n#AITools #AITips #Productivity #Email",
+        "tiktok": "How to summarize a long email thread with AI.\n\nLong email chain? Step 3 gives you the decision.\n\nWatch for 3 steps.\n\nFollow for daily AI skills and people skills.\n\n#AITools #AITips #Productivity #Email"
+      }
+    }
+  ]
+}
