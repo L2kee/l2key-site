@@ -1,0 +1,17 @@
+{
+  "seconds": 32.92,
+  "cover_ms": 2502,
+  "engine": 2,
+  "look": "blueprint",
+  "motion": {
+    "hook": "words",
+    "why": "brush",
+    "num": "drawn",
+    "step": "brush",
+    "cta": "scribble",
+    "change": "ripple",
+    "scene": "orb"
+  },
+  "voice": "bf_lily@1.15",
+  "music": "make-money"
+}

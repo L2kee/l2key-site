@@ -1,0 +1,17 @@
+{
+  "seconds": 41.71,
+  "cover_ms": 3400,
+  "engine": 2,
+  "look": "editorial",
+  "motion": {
+    "hook": "words",
+    "why": "wipe",
+    "num": "pop",
+    "step": "circle",
+    "cta": "trace",
+    "change": "fade",
+    "scene": "grid"
+  },
+  "voice": "bf_lily@1.15",
+  "music": "make-funk"
+}

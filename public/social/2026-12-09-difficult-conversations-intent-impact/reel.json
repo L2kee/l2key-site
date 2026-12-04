@@ -1,0 +1,17 @@
+{
+  "seconds": 36.85,
+  "cover_ms": 2828,
+  "engine": 2,
+  "look": "noir",
+  "motion": {
+    "hook": "letters",
+    "why": "brush",
+    "num": "drawn",
+    "step": "rise",
+    "cta": "brush",
+    "change": "up",
+    "scene": "glow"
+  },
+  "voice": "bf_lily@1.15",
+  "music": "poor-but-happy"
+}

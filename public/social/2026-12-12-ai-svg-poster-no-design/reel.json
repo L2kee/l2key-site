@@ -1,0 +1,17 @@
+{
+  "seconds": 38.73,
+  "cover_ms": 3379,
+  "engine": 2,
+  "look": "gold",
+  "motion": {
+    "hook": "letters",
+    "why": "circle",
+    "num": "drop",
+    "step": "lightup",
+    "cta": "orbit",
+    "change": "ink",
+    "scene": "particles"
+  },
+  "voice": "bf_lily@1.15",
+  "music": "puppy-love"
+}

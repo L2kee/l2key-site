@@ -1,0 +1,17 @@
+{
+  "seconds": 34.42,
+  "cover_ms": 3031,
+  "engine": 2,
+  "look": "teal",
+  "motion": {
+    "hook": "rise",
+    "why": "circle",
+    "num": "drop",
+    "step": "brush",
+    "cta": "pulse",
+    "change": "blur",
+    "scene": "orb"
+  },
+  "voice": "bf_lily@1.15",
+  "music": "blue-skies"
+}

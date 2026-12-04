@@ -1,0 +1,17 @@
+{
+  "seconds": 36.94,
+  "cover_ms": 2846,
+  "engine": 2,
+  "look": "cream",
+  "motion": {
+    "hook": "words",
+    "why": "circle",
+    "num": "drop",
+    "step": "words",
+    "cta": "nudge",
+    "change": "zoom",
+    "scene": "particles"
+  },
+  "voice": "bf_lily@1.15",
+  "music": "eat"
+}
